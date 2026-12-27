@@ -2002,12 +2002,18 @@
     "tournaments": [
       "Sudamericano 1993"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Barajita n.º 142, Toros de Aragua · Miniatura de Google Imágenes, enlace aportado por Anyel · Autor no indicado",
     "debut": "28 de mayo de 1993 · Sudamericano 1993 · debutante #155",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1973 · Aragua · 1,95 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "position": "Alero",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrkd5XwbvBQwdpvE8e0m-CHUH4SohCnFujcB6Cfb9dD2Fh5miFscd2PrIq&s=10",
+    "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrkd5XwbvBQwdpvE8e0m-CHUH4SohCnFujcB6Cfb9dD2Fh5miFscd2PrIq&s=10",
+    "photoPosition": "center top",
+    "photoZoom": "1.55",
+    "photoZoomOrigin": "62% 12%"
   },
   {
     "name": "Alexander Vargas",

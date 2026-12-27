@@ -197,7 +197,12 @@
     ],
     "photo": "assets/player-carlos-fulda-fiba-headshot.jpg",
     "photoSource": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_300,c_fill/q_auto/f_auto/.headshot--person_395842?buster=20808",
-    "photoLabel": "FIBA · copia local del retrato de jugador"
+    "photoLabel": "FIBA · copia local del retrato de jugador",
+    "debut": "22 de agosto de 2025 · debutante #246",
+    "debutType": "oficial",
+    "debutSource": "https://canchalatina.com/2025/08/26/%F0%9F%87%BB%F0%9F%87%AA-el-uno-para-uno-de-la-seleccion-de-venezuela-en-la-americup-2025/",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Canadá · AmeriCup 2025",
+    "debutDateSource": "https://www.fiba.basketball/en/events/fiba-americup-2025/teams/venezuela/395842-carlos-fulda"
   },
   {
     "photoLabel": "Copia local · imagen aportada por Anyel",
@@ -246,7 +251,11 @@
     ],
     "photo": "assets/player-cesar-garcia-fiba-headshot.jpg",
     "photoSource": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_300,c_fill/q_auto/f_auto/.headshot--person_180382?buster=20808",
-    "photoLabel": "FIBA · copia local del retrato de jugador"
+    "photoLabel": "FIBA · copia local del retrato de jugador",
+    "debut": "31 de agosto de 2015 · debutante #211",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2015/08/venezuela-debuta-con-victoria-en-el.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Cuba · Preolímpico 2015"
   },
   {
     "name": "César Portillo",
@@ -282,7 +291,12 @@
     ],
     "photo": "assets/player-david-cubillan-anyel-actual.png",
     "photoSource": "https://www.heraldo.es/noticias/deportes/baloncesto/2020/08/05/david-cubillan-campeon-america-penas-1389518.html",
-    "photoLabel": "Copia local · foto aportada por Anyel"
+    "photoLabel": "Copia local · foto aportada por Anyel",
+    "debut": "26 de julio de 2010",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2011/08/los-debutantes-de-la-seleccion.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Argentina · Sudamericano de Neiva",
+    "debutDateSource": "https://www.fiba.basketball/en/events/south-american-championship-for-men-6109/teams/venezuela/183655-david-cubillan"
   },
   {
     "name": "David Díaz",
@@ -338,7 +352,12 @@
     ],
     "photo": "assets/player-dwight-lewis-padron-fiba-headshot.jpg",
     "photoSource": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_300,c_fill/q_auto/f_auto/.headshot--person_186619?buster=20808",
-    "photoLabel": "FIBA · copia local del retrato de jugador"
+    "photoLabel": "FIBA · copia local del retrato de jugador",
+    "debut": "1 de septiembre de 2011",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2011/08/los-debutantes-de-la-seleccion.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Cuba · Preolímpico de Mar del Plata",
+    "debutDateSource": "https://www.fiba.basketball/en/events/fiba-americas-championship-for-menolympic-qualifying-tournament-4354/teams/venezuela/186619-dwight-lewis"
   },
   {
     "name": "Edgar Martínez",
@@ -358,9 +377,10 @@
     "tournaments": [],
     "photo": "assets/player-edson-tovar.png",
     "photoLabel": "Foto aportada por Anyel · fondo modificado",
-    "debut": "27 de febrero de 2026",
+    "debut": "27 de febrero de 2026 · debutante #247",
     "debutLabel": "Debut confirmado · Brasil vs. Venezuela",
-    "debutSource": "https://www.fiba.basketball/es/events/fiba-basketball-world-cup-2027-americas-qualifiers/teams/venezuela/313766-edson-tovar"
+    "debutSource": "https://www.fiba.basketball/es/events/fiba-basketball-world-cup-2027-americas-qualifiers/teams/venezuela/313766-edson-tovar",
+    "debutNumberSource": "https://www.sehablabasket.com/2026/02/venezuela-no-pudo-en-su-visita-brasil.html"
   },
   {
     "name": "Edwin Mijares",
@@ -571,12 +591,13 @@
       "Sudamericano 2016"
     ],
     "position": "Base",
-    "debut": "25 de julio de 2010",
+    "debut": "26 de julio de 2010",
     "debutLabel": "Debut confirmado · Sudamericano de Neiva",
     "debutSource": "https://canchalatina.com/2025/08/09/%F0%9F%87%BB%F0%9F%87%AA-la-fructifera-carrera-de-gregory-vargas-en-numeros/",
     "photo": "assets/player-gregory-vargas-proballers.jpg",
     "photoSource": "https://www.proballers.com/media/cache/torso_player_white_v2/ul/player/2023-2024-venezuela-vargas-gregory-1f1f3911-19f3-6362-9a06-ff00aebd2510.jpg",
-    "photoLabel": "Copia local · fuente registrada"
+    "photoLabel": "Copia local · fuente registrada",
+    "debutDateSource": "https://www.fiba.basketball/en/events/south-american-championship-for-men-6109/teams/venezuela/183655-david-cubillan"
   },
   {
     "name": "Greivis Vásquez",
@@ -610,7 +631,11 @@
     ],
     "photo": "assets/player-harold-cazorla-fiba-headshot.jpg",
     "photoSource": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_400,c_fill/q_auto/f_auto/.headshot--person_225382?buster=20808",
-    "photoLabel": "FIBA · copia local del retrato de jugador"
+    "photoLabel": "FIBA · copia local del retrato de jugador",
+    "debut": "3 de agosto de 2015 (Copa Stankovic, no oficial) · debut oficial: 26 de junio de 2016",
+    "debutSource": "https://www.sehablabasket.com/2015/08/venezuela-cae-en-el-inicio-de-la-copa.html",
+    "debutLabel": "Primer partido · Venezuela vs. Nueva Zelanda",
+    "debutDateSource": "https://www.fiba.basketball/en/events/south-american-championship-for-men-9597/teams/venezuela/225382-harol-cazorla"
   },
   {
     "name": "Harold Keeling",
@@ -662,7 +687,12 @@
     "stat": "Mundial 2019: 13 puntos y 6,2 asistencias por partido en 5 juegos.",
     "statSource": "https://www.fiba.basketball/en/history/201-fiba-basketball-world-cup/9472/players/176744-heissler-guillent",
     "photoSource": "https://pbs.twimg.com/media/F1XNVLyWIAEMZCQ.jpg",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "30 de agosto de 2011",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2011/08/los-debutantes-de-la-seleccion.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Brasil · Preolímpico de Mar del Plata",
+    "debutDateSource": "https://www.fiba.basketball/en/events/fiba-americas-championship-for-menolympic-qualifying-tournament-4354/teams/venezuela/176744-heissler-guillent"
   },
   {
     "name": "Iván Olivares",
@@ -698,7 +728,11 @@
     ],
     "photo": "assets/player-javinger-vargas-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeJYJC5fgnlHIMmzsRpKIVyEplc80HErBw7MGUMm3jyFg4IE7xS1UrQw&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "3 de agosto de 2015 (Copa Stankovic, no oficial) · debut oficial: 31 de agosto de 2015 · debutante #212",
+    "debutSource": "https://www.sehablabasket.com/2015/08/venezuela-cae-en-el-inicio-de-la-copa.html",
+    "debutLabel": "Primer partido · Venezuela vs. Nueva Zelanda",
+    "debutDateSource": "https://www.sehablabasket.com/2015/08/venezuela-debuta-con-victoria-en-el.html"
   },
   {
     "name": "Jesús Centeno",
@@ -746,7 +780,12 @@
     "statSource": "https://www.fiba.basketball/en/players/152479-jhornan-zamora",
     "statLabel": "Estadísticas FIBA · selección senior",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk4OZA5RUvVFzkNOnTaI2gUHjRqawSXQBMdKg0gXxBnpu3DbJScw7tF0c&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "18 de junio de 2012",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2012/06/todo-listo-para-el-suramericano.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Chile · Sudamericano 2012",
+    "debutDateSource": "https://www.fiba.basketball/en/events/south-american-championship-for-men-7019/teams/venezuela/152479-jhornan-zamora"
   },
   {
     "name": "John Cox",
@@ -790,7 +829,12 @@
     ],
     "photo": "assets/player-jose-bravo-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7QjNufw8uIap6mF3UbZkyhn_LazPOQQrKn1urDh0haXD7F1c9Gvu61Y&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "30 de agosto de 2011",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2011/08/los-debutantes-de-la-seleccion.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Brasil · Preolímpico de Mar del Plata",
+    "debutDateSource": "https://www.fiba.basketball/es/history/184-fiba-americup/4354/players/170201-jose-bravo"
   },
   {
     "name": "José Echenique",
@@ -810,7 +854,11 @@
       "Mundial FIBA 2023"
     ],
     "photo": "assets/player-jose-materan-anyel.png",
-    "photoLabel": "Foto aportada por Anyel · uniforme de Venezuela"
+    "photoLabel": "Foto aportada por Anyel · uniforme de Venezuela",
+    "debut": "2 de julio de 2018 · debutante #225",
+    "debutType": "oficial",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Chile"
   },
   {
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDOIaFPj8cPkwelFOa0h0SsNsY-jdLuKgjIJPIECD6uy40tLG5nGohfzCe&s=10",
@@ -1079,7 +1127,12 @@
       "Sudamericano 2016"
     ],
     "photo": "assets/player-miguel-ruiz-anyel.png",
-    "photoLabel": "Foto aportada por Anyel · uniforme de Venezuela"
+    "photoLabel": "Foto aportada por Anyel · uniforme de Venezuela",
+    "debut": "24 de julio de 2014 · debutante #210",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2014/07/miguel-ruiz-nuevo-vinotinto.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Perú · Sudamericano 2014",
+    "debutDateSource": "https://www.fiba.basketball/en/events/south-american-championship-for-men-7757/teams/venezuela/192924-miguel-ruiz"
   },
   {
     "name": "Nelson “Kako” Solórzano",
@@ -1111,7 +1164,12 @@
     "photoLabel": "Basquet Plus · retrato de torneo",
     "stat": "FIBA Américas 2015: 9,8 puntos, 6 rebotes y 1,9 asistencias por partido en 10 juegos.",
     "statSource": "https://www.fiba.basketball/en/players/187118-nestor-colmenares",
-    "statLabel": "Estadísticas FIBA · selección senior"
+    "statLabel": "Estadísticas FIBA · selección senior",
+    "debut": "1 de septiembre de 2011",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2011/08/los-debutantes-de-la-seleccion.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Cuba · Preolímpico de Mar del Plata",
+    "debutDateSource": "https://www.fiba.basketball/en/events/fiba-americas-championship-for-menolympic-qualifying-tournament-4354/teams/venezuela/187118-nestor-colmenares"
   },
   {
     "name": "Nicolás Palma",
@@ -1172,7 +1230,12 @@
     "position": "Escolta",
     "photo": "assets/player-pedro-chourio-fiba-headshot.jpg",
     "photoSource": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_400,c_fill/q_auto/f_auto/.headshot--person_278865?buster=20808",
-    "photoLabel": "FIBA · copia local del retrato de jugador"
+    "photoLabel": "FIBA · copia local del retrato de jugador",
+    "debut": "27 de agosto de 2017 · debutante #215",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2020/10/pedro-chourio-trotamundos-es-mi-familia.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Argentina · AmeriCup 2017",
+    "debutDateSource": "https://www.fiba.basketball/en/events/fiba-americup-6348/teams/venezuela/278865-pedro-chourio"
   },
   {
     "name": "Rafael Guevara",
@@ -1333,7 +1396,12 @@
     "position": "Pívot",
     "photo": "assets/player-windi-graterol-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyhIwDHgXnXmavN6E_qD8zGx5ZM-DCy4_ciEH39WN_IJUKH92B4xH6VtFc&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "30 de agosto de 2011",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2011/08/los-debutantes-de-la-seleccion.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Brasil · Preolímpico de Mar del Plata",
+    "debutDateSource": "https://www.fiba.basketball/en/events/fiba-americas-championship-for-menolympic-qualifying-tournament-4354/teams/venezuela/172121-windi-graterol"
   },
   {
     "name": "Yeferson Guerra",
@@ -1342,7 +1410,11 @@
     ],
     "photo": "assets/player-yeferson-guerra-local.jpg",
     "photoSource": "https://pbs.twimg.com/media/Gj7gdhRaYAAIjy8.jpg",
-    "photoLabel": "Copia local · foto aportada por Anyel"
+    "photoLabel": "Copia local · foto aportada por Anyel",
+    "debut": "22 de febrero de 2024",
+    "debutType": "oficial",
+    "debutSource": "https://www.liderendeportes.com/basketball/seleccion-nacional/yeferson-guerra-seoane-siempre-me-dio-la-confianza/",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Colombia"
   },
   {
     "name": "Yohanner Sifontes",

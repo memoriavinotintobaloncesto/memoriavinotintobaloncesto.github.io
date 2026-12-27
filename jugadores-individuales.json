@@ -6,8 +6,15 @@
       "Mundial FIBA 2006"
     ],
     "photo": "assets/player-alejandro-barrios-local.jpg",
+    "photoPosition": "center top",
+    "photoZoom": "2.2",
+    "photoZoomOrigin": "41% 0%",
     "photoSource": "https://canchalatina.com/2021/03/12/tapipa-barrios-y-jesus-rodriguez-se-suman-a-taurinos-de-aragua/",
     "photoLabel": "Cancha Latina · foto de juego",
+    "morePhoto": {
+      "label": "Otra foto: FIBA Américas 2007, de Ned Dishman (Getty Images)",
+      "url": "https://www.gettyimages.com/detail/76401411"
+    },
     "debut": "13 de julio de 2004 · debutante #183",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/events/south-american-championship-for-men-3187/teams/venezuela/147663-manuel-alejandro-barrios",

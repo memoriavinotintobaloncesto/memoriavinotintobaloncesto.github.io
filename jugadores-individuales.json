@@ -2958,12 +2958,13 @@
     "tournaments": [
       "Sudamericano 1989"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Recorte de la foto de la preselección en Springfield, 1982 · Foto: Pedro Marrero · Jugador identificado por Anyel, por confirmar: no figura en la nómina publicada con esa foto",
     "debut": "1989 · Sudamericano 1989 · debutante #144",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1964 · Anzoátegui · 1,96 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-jose-luis-fernandez-1982.png"
   },
   {
     "name": "José Rafael Gómez",
@@ -3205,12 +3206,13 @@
       "Centroamericanos y del Caribe 1982",
       "Sudamericano 1983"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Recorte de la foto de la preselección en Springfield, 1982 · Foto: Pedro Marrero · Jugador identificado por Anyel, por confirmar: no figura en la nómina publicada con esa foto",
     "debut": "11 de febrero de 1973 · Bolivarianos 1973 · debutante #100",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1954 · Aragua",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-manuel-silvera-1982.png"
   },
   {
     "name": "Mauricio Castillo",

@@ -2383,7 +2383,7 @@
       "Sudamericano 2003",
       "Sudamericano 2004"
     ],
-    "photoLabel": "Foto en Eurobasket · Autor no indicado · Enlace aportado por Anyel",
+    "photoLabel": "Foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "23 de julio de 2003 · debutante #179",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/history/327-south-american-championship/2698/players/121961-edgar-orlando-arteaga-ladera",
@@ -2391,7 +2391,7 @@
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1976 · Valencia · 1,98 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoSource": "https://www.eurobasket.com/photos/Arteaga_Edgar.png"
+    "photo": "assets/player-edgar-arteaga-anyel.png"
   },
   {
     "name": "Edgar Barrios",

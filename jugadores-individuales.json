@@ -3217,12 +3217,16 @@
     "tournaments": [
       "FIBA Américas 1995"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "15 de agosto de 1995 · FIBA Américas 1995 · debutante #163",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1971 · Lara · 1,96 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-miguel-angel-yepez-anyel.png",
+    "photoPosition": "center top",
+    "photoZoom": "1.6",
+    "photoZoomOrigin": "50% 3%"
   },
   {
     "name": "Miguel López",

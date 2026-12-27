@@ -1157,13 +1157,14 @@
       "Preolímpico 1988",
       "Sudamericano 1997"
     ],
-    "photo": "assets/player-jose-echenique-anyel.png",
-    "photoLabel": "Copia local · foto aportada por Anyel",
+    "photo": "assets/player-jose-echenique-1984-anyel.png",
+    "photoLabel": "Foto de 1984 aportada por Anyel · Fuente y autor por confirmar",
     "debut": "22 de mayo de 1988 · Torneo de las Américas 1988 · debutante #140",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1965 · Caracas · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 25%"
   },
   {
     "name": "José Materán",

@@ -3283,12 +3283,17 @@
     "tournaments": [
       "Sudamericano 1995"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto: cachebongo41 (Facebook) · Aportada por Anyel · Autor no indicado",
     "debut": "27 de mayo de 1995 · Sudamericano 1995 · debutante #160",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1969 · Caracas · 1,76 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-octavio-contreras-anyel.png",
+    "photoSource": "https://www.facebook.com/cachebongo41",
+    "photoPosition": "center top",
+    "photoZoom": "1.7",
+    "photoZoomOrigin": "98% 0%"
   },
   {
     "name": "Omar Fernández",

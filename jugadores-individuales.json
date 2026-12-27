@@ -3091,13 +3091,17 @@
       "Clasificatorios Mundial 2019",
       "Clasificatorios AmeriCup 2022"
     ],
-    "photoLabel": "Foto en La Vinotinto del Básquet · Autor no indicado",
+    "photoLabel": "FIBA · retrato oficial del jugador, enlazado desde su sitio",
     "debut": "28 de agosto de 2017 · AmeriCup 2017 · debutante #216",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1993 · Carabobo · 2,06 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "photoSource": "https://www.fiba.basketball/en/players/174106-luis-alexander-carrillo-trujillo",
+    "photo": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_400,c_fill/q_auto/f_auto/.headshot--person_174106?buster=20815",
+    "photoPosition": "53% top",
+    "photoZoom": "1.3",
+    "photoZoomOrigin": "50% 0%"
   },
   {
     "name": "Luis González",

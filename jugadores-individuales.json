@@ -2060,24 +2060,30 @@
     "tournaments": [
       "Sudamericano 1989"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Barajita n.º 104 · Miniatura de Google Imágenes, enlace aportado por Anyel · Autor no indicado",
     "debut": "1989 · Sudamericano 1989 · debutante #145",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1966 · Yaracuy · 1,93 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPIZZs21JWIFqDUPndqX_1nKLrpe9LLc7pHL7Q7cjRteQdVAubKet46Lo5&s=10",
+    "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPIZZs21JWIFqDUPndqX_1nKLrpe9LLc7pHL7Q7cjRteQdVAubKet46Lo5&s=10",
+    "photoPosition": "center top",
+    "photoZoom": "1.45",
+    "photoZoomOrigin": "36% 0%"
   },
   {
     "name": "Amber Marín",
     "tournaments": [
       "Sudamericano 2008"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "2008 · Sudamericano 2008 · debutante #195",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1981 · Zulia · 2,07 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-amber-marin-anyel.png"
   },
   {
     "name": "Andrés Bracho",

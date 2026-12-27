@@ -368,13 +368,17 @@
       "Premundial de las Américas · México 1989",
       "Sudamericano 1991"
     ],
-    "photo": "assets/player-cesar-portillo-color-contraste.png",
-    "photoLabel": "Foto aportada por Anyel · solo color y contraste ajustados",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrm6D6zM8I6IecT2V3-24U219xo9yqUadyhFxXZQyySJ4a5cKjxomBWPc&s=10",
+    "photoLabel": "Recorte de prensa, miniatura de Google Imágenes · Enlace aportado por Anyel · Medio y autor por identificar",
     "debut": "26 de julio de 1985 · Sudamericano 1985 · debutante #133",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1968 · Anzoátegui · 2,06 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrm6D6zM8I6IecT2V3-24U219xo9yqUadyhFxXZQyySJ4a5cKjxomBWPc&s=10",
+    "photoPosition": "10% top",
+    "photoZoom": "1.6",
+    "photoZoomOrigin": "16% 7%"
   },
   {
     "name": "Cruz Lairet",

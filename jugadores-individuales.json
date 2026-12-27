@@ -187,16 +187,19 @@
       "Repechaje olímpico 2012",
       "Sudamericano 2010"
     ],
-    "photo": "assets/player-axiers-sucre-local.jpg",
-    "photoSource": "https://comojuega.wordpress.com/2011/07/29/axiers-sucre/",
-    "photoLabel": "¿Cómo Juega? · foto de cuerpo entero, rostro visible",
+    "photo": "assets/player-axiers-sucre-deportes1.png",
+    "photoSource": "https://deportes1venezuela.wordpress.com/2016/04/29/axiers-sucre-el-gigante-del-ano-de-la-lpb/",
+    "photoLabel": "Foto: Deportes1 Venezuela, 29/04/2016 · Nota publicada por marcano87jorge, con Correo del Caroní como fuente · Fotógrafo no indicado",
     "debut": "22 de agosto de 2007 · debutante #186",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/events/fiba-americas-championship-for-menolympic-qualifying-tournament-3302/teams/venezuela/145821-axiers-sucre",
     "debutLabel": "Debut oficial confirmado · Venezuela vs. Estados Unidos · FIBA Américas 2007",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1978 · Anzoátegui · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center top",
+    "photoZoom": "1.7",
+    "photoZoomOrigin": "57% 6%"
   },
   {
     "name": "Brayan González",

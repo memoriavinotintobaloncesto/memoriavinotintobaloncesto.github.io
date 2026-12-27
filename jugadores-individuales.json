@@ -3327,12 +3327,16 @@
       "Bolivarianos 1961",
       "Centroamericanos y del Caribe 1962"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Como entrenador de Trotamundos en el Sudamericano de Clubes Campeones 1989, Asunción · Recorte aportado por Anyel · Foto de Facebook con el nombre “Jorge Freites” impreso; página de origen y autoría por confirmar",
     "debut": "3 de diciembre de 1961 · Bolivarianos 1961 · debutante #63",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1934 · Anzoátegui",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-pedro-espinoza-anyel.png",
+    "photoPosition": "center top",
+    "photoZoom": "1.4",
+    "photoZoomOrigin": "50% 0%"
   },
   {
     "name": "Pedro Jiménez",

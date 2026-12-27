@@ -603,7 +603,8 @@
     "photoLabel": "Copia local · foto aportada por Anyel",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 2004 · Falcón · 2,21 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 56%"
   },
   {
     "photo": "assets/player-ernesto-hernandez-anyel.jpg",
@@ -1114,7 +1115,8 @@
     "debutDateSource": "https://www.fiba.basketball/es/basketballworldcup/2019/americas-qualifiers/game/2202/Venezuela-Chile",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1996 · Guárico · 2,03 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 48%"
   },
   {
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGSfOIBMJRxG9aXLBjZZ7jLNL2XCEo8hfi8btoVFz0p1AI3oukdd_fjCNd&s=10",
@@ -1488,7 +1490,8 @@
     "debutDateSource": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2019-americas-qualifiers-10762/teams/venezuela/170075-michael-carrera",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1993 · Anzoátegui · 1,96 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 47%"
   },
   {
     "name": "Miguel Ángel Marriaga",
@@ -1661,7 +1664,8 @@
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1977 · Mérida · 2,07 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 19%"
   },
   {
     "name": "Pedro Chourio",
@@ -1747,7 +1751,8 @@
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1973 · Guárico · 2,08 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 52%"
   },
   {
     "name": "Richard Medina",
@@ -1808,7 +1813,8 @@
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1964 · Miranda · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 46%"
   },
   {
     "name": "Sam Shepherd",
@@ -1842,7 +1848,8 @@
     "debutLabel": "Debut oficial confirmado · Venezuela vs. Argentina · Mundial 2002",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1977 · Anzoátegui · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 43%"
   },
   {
     "name": "Víctor David Díaz",

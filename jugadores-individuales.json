@@ -2366,12 +2366,13 @@
     "tournaments": [
       "Sudamericano 1989"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Barajita n.º 123 de un álbum de baloncesto · Imagen de Facebook aportada por Anyel · Página y autor por confirmar",
     "debut": "1989 · Sudamericano 1989 · debutante #146",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1966 · Aragua · 1,85 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-daniel-seijas-barajita.png"
   },
   {
     "name": "Diógenes Peña",

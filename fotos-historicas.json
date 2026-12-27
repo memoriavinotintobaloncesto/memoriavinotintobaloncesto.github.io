@@ -26,7 +26,47 @@
     "title": "Selección de Venezuela · años 70 (1976-78)",
     "roster": [],
     "rosterNote": "Torneo, nómina y año exacto por confirmar.",
-    "sourceLabel": "Foto aportada por Anyel"
+    "sourceLabel": "Foto aportada por Anyel",
+    "references": [
+      {
+        "title": "Sudamericano de Valdivia 1977",
+        "text": "4.º lugar, 5 ganados y 3 perdidos. Entrenador: Francisco “Paco” Diez. Nómina publicada (11): Raúl Cabrera, Arístides Comminakis, Bruno D’Addezio, Héctor García, Cruz Lairet, Luis Lairet, Alí Machado, Ramón “Tulo” Rivero, Manuel Silvera, Luis “Kunda” Tovar y Jorge Valera.",
+        "sources": [
+          {
+            "label": "Bajo el aro, p. 205",
+            "url": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=205"
+          },
+          {
+            "label": "Wikipedia, nómina",
+            "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_baloncesto_de_Venezuela"
+          }
+        ]
+      },
+      {
+        "title": "Juegos Bolivarianos de La Paz 1977",
+        "text": "Medalla de oro: 76-69 a Perú y 109-82 a Bolivia. Entrenador: Francisco “Paco” Diez. Nómina parcial: Leopoldo Bompart, Bruno D’Addezio y Ramón “Tulo” Rivero.",
+        "sources": [
+          {
+            "label": "Bajo el aro, p. 205",
+            "url": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=205"
+          },
+          {
+            "label": "Cancha Latina, jugadores",
+            "url": "https://canchalatina.com/2020/06/14/se-cumplen-46-anos-del-primer-juego-de-la-liga-especial-de-baloncesto/"
+          }
+        ]
+      },
+      {
+        "title": "Centroamericanos y del Caribe de Medellín 1978",
+        "text": "3.º de su grupo (3-2) y 1-5 en la segunda fase. Entrenador: Francisco “Paco” Diez. Nómina sin fuente todavía.",
+        "sources": [
+          {
+            "label": "Bajo el aro, pp. 205-206",
+            "url": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=205"
+          }
+        ]
+      }
+    ]
   },
   {
     "era": "70",

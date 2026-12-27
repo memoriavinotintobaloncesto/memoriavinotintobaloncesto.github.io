@@ -2473,7 +2473,47 @@ const photos=[
     "title": "Selección de Venezuela · años 70 (1976-78)",
     "roster": [],
     "rosterNote": "Torneo, nómina y año exacto por confirmar.",
-    "sourceLabel": "Foto aportada por Anyel"
+    "sourceLabel": "Foto aportada por Anyel",
+    "references": [
+      {
+        "title": "Sudamericano de Valdivia 1977",
+        "text": "4.º lugar, 5 ganados y 3 perdidos. Entrenador: Francisco “Paco” Diez. Nómina publicada (11): Raúl Cabrera, Arístides Comminakis, Bruno D’Addezio, Héctor García, Cruz Lairet, Luis Lairet, Alí Machado, Ramón “Tulo” Rivero, Manuel Silvera, Luis “Kunda” Tovar y Jorge Valera.",
+        "sources": [
+          {
+            "label": "Bajo el aro, p. 205",
+            "url": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=205"
+          },
+          {
+            "label": "Wikipedia, nómina",
+            "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_baloncesto_de_Venezuela"
+          }
+        ]
+      },
+      {
+        "title": "Juegos Bolivarianos de La Paz 1977",
+        "text": "Medalla de oro: 76-69 a Perú y 109-82 a Bolivia. Entrenador: Francisco “Paco” Diez. Nómina parcial: Leopoldo Bompart, Bruno D’Addezio y Ramón “Tulo” Rivero.",
+        "sources": [
+          {
+            "label": "Bajo el aro, p. 205",
+            "url": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=205"
+          },
+          {
+            "label": "Cancha Latina, jugadores",
+            "url": "https://canchalatina.com/2020/06/14/se-cumplen-46-anos-del-primer-juego-de-la-liga-especial-de-baloncesto/"
+          }
+        ]
+      },
+      {
+        "title": "Centroamericanos y del Caribe de Medellín 1978",
+        "text": "3.º de su grupo (3-2) y 1-5 en la segunda fase. Entrenador: Francisco “Paco” Diez. Nómina sin fuente todavía.",
+        "sources": [
+          {
+            "label": "Bajo el aro, pp. 205-206",
+            "url": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=205"
+          }
+        ]
+      }
+    ]
   },
   {
     "era": "70",
@@ -3397,7 +3437,7 @@ const photos=[
     "sourceLabel": "FVB · convocatoria oficial de 12 jugadores"
   }
 ];
-document.getElementById('photo-grid').innerHTML=photos.map(p=>`<article class="photo-card ${p.cropPhoto?'photo-crop':''}"><a class="photo-open" href="${p.imageUrl||`${encodeURIComponent(p.file)}`}" target="_blank" rel="noopener"><div class="photo-image"><img loading="lazy" decoding="async" src="${liviana(p.imageUrl||p.file)}" alt="${esc(p.title)}"></div></a><div class="photo-caption"><span>${esc(p.tournament||p.year||'Archivo fotográfico')}</span><h3>${esc(p.title)}</h3>${p.roster?.length?`<details class="roster"><summary>Nómina de la selección (${p.roster.length+(p.unpicturedRoster?.length||0)})</summary><ul>${p.roster.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>${p.unpicturedRoster?.length?`<p class="roster-extra"><strong>Otros integrantes (no aparecen en la foto):</strong></p><ul>${p.unpicturedRoster.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}${p.result?`<p class="roster-extra"><strong>Resultado:</strong> ${esc(p.result)}</p>`:''}${p.coaches?.length?`<p class="roster-extra"><strong>Entrenadores:</strong> ${esc(p.coaches.join(' · '))}</p>`:''}${p.rosterNote?`<p class="roster-extra">${esc(p.rosterNote)}</p>`:''}${p.source?`<a class="roster-source" href="${esc(p.source)}" target="_blank" rel="noopener">Fuente: ${esc(p.sourceLabel||'consultar')}</a>`:p.sourceLabel?`<span class="roster-source">${esc(p.sourceLabel)}</span>`:''}</details>`:`<p class="roster-pending">${esc(p.rosterNote||'Nómina pendiente de confirmar.')}</p>`}</div></article>`).join('');const holder=document.getElementById('cards'), search=document.getElementById('search'), tournamentFilter=document.getElementById('tournament-filter');let era='todos';
+document.getElementById('photo-grid').innerHTML=photos.map(p=>`<article class="photo-card ${p.cropPhoto?'photo-crop':''}"><a class="photo-open" href="${p.imageUrl||`${encodeURIComponent(p.file)}`}" target="_blank" rel="noopener"><div class="photo-image"><img loading="lazy" decoding="async" src="${liviana(p.imageUrl||p.file)}" alt="${esc(p.title)}"></div></a><div class="photo-caption"><span>${esc(p.tournament||p.year||'Archivo fotográfico')}</span><h3>${esc(p.title)}</h3>${p.roster?.length?`<details class="roster"><summary>Nómina de la selección (${p.roster.length+(p.unpicturedRoster?.length||0)})</summary><ul>${p.roster.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>${p.unpicturedRoster?.length?`<p class="roster-extra"><strong>Otros integrantes (no aparecen en la foto):</strong></p><ul>${p.unpicturedRoster.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}${p.result?`<p class="roster-extra"><strong>Resultado:</strong> ${esc(p.result)}</p>`:''}${p.coaches?.length?`<p class="roster-extra"><strong>Entrenadores:</strong> ${esc(p.coaches.join(' · '))}</p>`:''}${p.rosterNote?`<p class="roster-extra">${esc(p.rosterNote)}</p>`:''}${p.source?`<a class="roster-source" href="${esc(p.source)}" target="_blank" rel="noopener">Fuente: ${esc(p.sourceLabel||'consultar')}</a>`:p.sourceLabel?`<span class="roster-source">${esc(p.sourceLabel)}</span>`:''}</details>`:`<p class="roster-pending">${esc(p.rosterNote||'Nómina pendiente de confirmar.')}</p>`}${p.references?.length?`<details class="roster"><summary>Por confirmar: torneos de esos años (${p.references.length})</summary><p class="roster-extra">Son referencias de la época. No está confirmado que la foto sea de alguno de estos torneos.</p>${p.references.map(r=>`<p class="roster-extra"><strong>${esc(r.title)}.</strong> ${esc(r.text)}</p>${r.sources.map(s=>`<a class="roster-source" href="${esc(s.url)}" target="_blank" rel="noopener">Fuente: ${esc(s.label)}</a>`).join('')}`).join('')}</details>`:''}</div></article>`).join('');const holder=document.getElementById('cards'), search=document.getElementById('search'), tournamentFilter=document.getElementById('tournament-filter');let era='todos';
 [...new Set(games.map(g=>g.tournament||'Otros / por identificar'))].sort((a,b)=>a.localeCompare(b,'es')).forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=t;tournamentFilter.appendChild(o)});
 function render(){let q=search.value.trim().toLowerCase(), tournament=tournamentFilter.value;let list=games.filter(g=>(era==='todos'||g.era===era)&&(tournament==='todos'||g.tournament===tournament)&&(!q||`${g.year} ${g.opponent} ${g.event} ${g.title} ${g.tournament}`.toLowerCase().includes(q)));holder.innerHTML=list.length?list.map(g=>`<a class="card" href="https://www.youtube.com/watch?v=${encodeURIComponent(g.id)}" target="_blank" rel="noopener"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${g.id}/hqdefault.jpg" alt="Miniatura ${esc(g.title)}"><span class="year">${g.year||"Archivo"}</span><span class="play">▶</span></div><div class="body"><div class="meta"><span>${esc(g.tournament||g.event)}</span><span>Venezuela</span></div><h3>${esc(g.title)}</h3><div class="card-foot"><span>${g.opponent?`<b>VS</b> ${esc(g.opponent)}`:"Partido histórico"}</span><span>Ver video ↗</span></div></div></a>`).join(''):'<div class="empty">No encontramos partidos con esa búsqueda. Prueba con otro año o rival.</div>'}
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelector('.filter.active').classList.remove('active');b.classList.add('active');era=b.dataset.era;render()}));document.querySelectorAll('[data-decade]').forEach(a=>a.addEventListener('click',()=>{era=a.dataset.decade;document.querySelector('.filter.active').classList.remove('active');document.querySelector(`[data-era="${era}"]`).classList.add('active');render()}));search.addEventListener('input',render);tournamentFilter.addEventListener('change',render);render();

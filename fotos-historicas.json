@@ -195,8 +195,21 @@
     "file": "Seleccion_1983-previa-1987.png",
     "title": "Selección de Venezuela · foto previa al Sudamericano 1987",
     "tournament": "Por identificar",
-    "roster": [],
-    "rosterNote": "Imagen identificada como foto previa al Sudamericano de 1987. Falta confirmar en qué torneo se tomó y quiénes aparecen."
+    "roster": [
+      "Douglas Barinas",
+      "Felice Parisi",
+      "Luis Jiménez",
+      "Martín Escobar",
+      "Sam Shepherd",
+      "Carl Herrera",
+      "Luis Sosa",
+      "Gabriel Estaba",
+      "Armando Becker",
+      "José Acosta"
+    ],
+    "rosterNote": "Nombres aportados por Anyel, del más cercano a la cámara (derecha) al más lejano. Torneo por confirmar: esta alineación no coincide con ninguna nómina oficial de 1981 a 1992 en La Vinotinto del Básquet. Las más parecidas son las del Sudamericano y los Panamericanos de 1987, con 6 de los 10.",
+    "sourceLabel": "La Vinotinto del Básquet, nóminas por torneo",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "era": "80",

@@ -3047,14 +3047,18 @@
     "tournaments": [
       "Clasificatorios Mundial 2019"
     ],
-    "photoLabel": "Foto en La Vinotinto del Básquet · Autor no indicado",
+    "photoLabel": "La Vinotinto del Básquet · Foto aportada por Anyel · Autor no indicado",
     "debut": "22 de febrero de 2018 · debutante #223",
     "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
     "debutLabel": "Debut confirmado · Venezuela vs. Chile",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1992 · Anzoátegui · 2,00 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "photo": "assets/player-junior-martinez-anyel.png",
+    "photoSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center top",
+    "photoZoom": "1.6",
+    "photoZoomOrigin": "74% 0%"
   },
   {
     "name": "Kevin Palacios",

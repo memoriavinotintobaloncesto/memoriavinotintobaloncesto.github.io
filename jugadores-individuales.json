@@ -3537,12 +3537,15 @@
     "tournaments": [
       "Panamericanos 1991"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Imagen publicada en X (Twitter), enlace aportado por Anyel · Cuenta y autor por confirmar",
     "debut": "5 de agosto de 1991 · Panamericanos 1991 · debutante #151",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1965 · Caracas · 1,80 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "https://pbs.twimg.com/media/GFGiWZ3XMAAyeba.jpg",
+    "photoSource": "https://pbs.twimg.com/media/GFGiWZ3XMAAyeba.jpg",
+    "photoPosition": "70% top"
   },
   {
     "name": "Tulio Sánchez",

@@ -918,14 +918,26 @@
     "year": 2026,
     "file": "image.png",
     "title": "Preclasificatorio FIBA AmeriCup 2029 · Venezuela · 2026",
-    "roster": [],
-    "tournament": "Por identificar",
+    "roster": [
+      "Yohanner Sifontes (capitán)",
+      "Edson Tovar",
+      "Franger Pirela",
+      "Carlos Fulda",
+      "Yeferson Guerra",
+      "José Ascanio",
+      "Luis Duarte",
+      "Anyelo Cisneros",
+      "Fernando Fuenmayor",
+      "Nicolás Palma",
+      "Elián Centeno",
+      "Enrique Medina"
+    ],
+    "tournament": "Preclasificatorio AmeriCup 2029",
     "result": "1.º del grupo B (3–0); avanzó a los Clasificatorios FIBA AmeriCup 2029",
     "coaches": [
       "Alexis Cedres"
     ],
     "source": "https://venezuela.basketball/pre-clasificatorios-al-fiba-americup-2029-los-12-convocados-de-venezuela/",
-    "sourceLabel": "FVB · convocatoria oficial de 12 jugadores",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina."
+    "sourceLabel": "FVB · convocatoria oficial de 12 jugadores"
   }
 ]

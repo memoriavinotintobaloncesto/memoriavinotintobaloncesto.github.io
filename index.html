@@ -3365,15 +3365,27 @@ const photos=[
     "year": 2026,
     "file": "image.png",
     "title": "Preclasificatorio FIBA AmeriCup 2029 · Venezuela · 2026",
-    "roster": [],
-    "tournament": "Por identificar",
+    "roster": [
+      "Yohanner Sifontes (capitán)",
+      "Edson Tovar",
+      "Franger Pirela",
+      "Carlos Fulda",
+      "Yeferson Guerra",
+      "José Ascanio",
+      "Luis Duarte",
+      "Anyelo Cisneros",
+      "Fernando Fuenmayor",
+      "Nicolás Palma",
+      "Elián Centeno",
+      "Enrique Medina"
+    ],
+    "tournament": "Preclasificatorio AmeriCup 2029",
     "result": "1.º del grupo B (3–0); avanzó a los Clasificatorios FIBA AmeriCup 2029",
     "coaches": [
       "Alexis Cedres"
     ],
     "source": "https://venezuela.basketball/pre-clasificatorios-al-fiba-americup-2029-los-12-convocados-de-venezuela/",
-    "sourceLabel": "FVB · convocatoria oficial de 12 jugadores",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina."
+    "sourceLabel": "FVB · convocatoria oficial de 12 jugadores"
   }
 ];
 document.getElementById('photo-grid').innerHTML=photos.map(p=>`<article class="photo-card ${p.cropPhoto?'photo-crop':''}"><a class="photo-open" href="${p.imageUrl||`${encodeURIComponent(p.file)}`}" target="_blank" rel="noopener"><div class="photo-image"><img loading="lazy" decoding="async" src="${liviana(p.imageUrl||p.file)}" alt="${esc(p.title)}"></div></a><div class="photo-caption"><span>${esc(p.tournament||p.year||'Archivo fotográfico')}</span><h3>${esc(p.title)}</h3>${p.roster?.length?`<details class="roster"><summary>Nómina de la selección (${p.roster.length+(p.unpicturedRoster?.length||0)})</summary><ul>${p.roster.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>${p.unpicturedRoster?.length?`<p class="roster-extra"><strong>Otros integrantes (no aparecen en la foto):</strong></p><ul>${p.unpicturedRoster.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}${p.result?`<p class="roster-extra"><strong>Resultado:</strong> ${esc(p.result)}</p>`:''}${p.coaches?.length?`<p class="roster-extra"><strong>Entrenadores:</strong> ${esc(p.coaches.join(' · '))}</p>`:''}${p.rosterNote?`<p class="roster-extra">${esc(p.rosterNote)}</p>`:''}${p.source?`<a class="roster-source" href="${esc(p.source)}" target="_blank" rel="noopener">Fuente: ${esc(p.sourceLabel||'consultar')}</a>`:p.sourceLabel?`<span class="roster-source">${esc(p.sourceLabel)}</span>`:''}</details>`:`<p class="roster-pending">${esc(p.rosterNote||'Nómina pendiente de confirmar.')}</p>`}</div></article>`).join('');const holder=document.getElementById('cards'), search=document.getElementById('search'), tournamentFilter=document.getElementById('tournament-filter');let era='todos';

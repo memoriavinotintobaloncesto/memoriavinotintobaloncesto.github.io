@@ -2879,13 +2879,18 @@
     "tournaments": [
       "FIBA Américas 1997"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Gira por Estados Unidos con la preselección, 1998 · Foto: cachebongo41 (Facebook) · Aportada por Anyel · Autor no indicado",
     "debut": "21 de agosto de 1997 · FIBA Américas 1997 · debutante #167",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1969 · Miranda · 2,04 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "debutDateSource": "https://www.fiba.basketball/en/players/145713-jose-angel-hernandez"
+    "debutDateSource": "https://www.fiba.basketball/en/players/145713-jose-angel-hernandez",
+    "photo": "assets/player-jose-angel-hernandez-cachebongo41.png",
+    "photoSource": "https://www.facebook.com/photo?fbid=306849558110151&set=a.214829570645484",
+    "photoPosition": "center top",
+    "photoZoom": "1.4",
+    "photoZoomOrigin": "57% 42%"
   },
   {
     "name": "José Aníbal Jiménez",

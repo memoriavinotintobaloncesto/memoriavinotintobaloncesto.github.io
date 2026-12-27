@@ -2410,18 +2410,19 @@
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
-    "name": "Eduardo Crespo (1993)",
+    "name": "Eduardo Crespo",
     "tournaments": [
       "Sudamericano 1993",
       "FIBA Américas 1993",
       "Sudamericano 1995"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "28 de mayo de 1993 · Sudamericano 1993 · debutante #152",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1973 · Zulia · 2,06 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-eduardo-crespo-anyel.png"
   },
   {
     "name": "Elías Briceño",

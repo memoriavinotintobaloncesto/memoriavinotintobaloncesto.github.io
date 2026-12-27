@@ -4,20 +4,43 @@
     "year": 1977,
     "file": "Sudamericano_1977_Valdivia.jpg",
     "title": "Selección de Venezuela · Sudamericano Valdivia 1977",
-    "tournament": "Por identificar",
-    "roster": [],
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina.",
-    "sourceLabel": "Nómina histórica del Sudamericano 1977",
+    "tournament": "Sudamericano 1977",
+    "roster": [
+      "Cruz Lairet",
+      "Luis Lairet",
+      "Luis “Kunda” Tovar",
+      "Ramón “Tulo” Rivero",
+      "Bruno D’Addezio"
+    ],
+    "rosterNote": "En la foto, de izquierda a derecha: Cruz Lairet (13), Luis Lairet (5), Luis “Kunda” Tovar (12), Ramón “Tulo” Rivero (8) y Bruno D’Addezio (10). La nómina publicada trae 11 nombres.",
+    "sourceLabel": "Wikipedia, nómina del torneo",
     "unpicturedRoster": [
       "Raúl Cabrera",
       "Arístides Comminakis",
-      "Héctor García",
+      "Héctor “Oreja” García",
       "Alí Machado",
-      "Manuel Silvera",
-      "Jorge Valera",
-      "Integrante restante por identificar"
+      "Manuel “Cámara” Silvera",
+      "Jorge Valera"
     ],
-    "source": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_baloncesto_de_Venezuela"
+    "source": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_baloncesto_de_Venezuela",
+    "result": "4.º lugar entre 9 selecciones (5 ganados, 3 perdidos).",
+    "coaches": [
+      "Francisco “Paco” Diez"
+    ],
+    "moreSources": [
+      {
+        "label": "Facebook, nombres en la foto",
+        "url": "https://www.facebook.com/groups/lev.basketball/permalink/10157190057193602/"
+      },
+      {
+        "label": "Se Habla Basket, resultados",
+        "url": "https://www.sehablabasket.com/2012/05/venezuela-en-los-suramericanos-de.html"
+      },
+      {
+        "label": "Bajo el aro, p. 205",
+        "url": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=205"
+      }
+    ]
   },
   {
     "era": "70",

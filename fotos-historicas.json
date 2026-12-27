@@ -130,13 +130,26 @@
     "file": "Seleccion_1982-Springfield.jpg",
     "title": "Preselección de Venezuela · amistoso en Springfield",
     "tournament": "Por identificar",
-    "roster": [],
+    "roster": [
+      "Nelson “Kako” Solórzano",
+      "Gustavo Maza",
+      "Silverio Leal",
+      "Douglas Barinas",
+      "Jorge Valera",
+      "Iván Olivares",
+      "Ramón “Tulo” Rivero",
+      "José Acosta",
+      "Gabriel Estaba",
+      "Affi Saet",
+      "Rubén “La Sierra” Rada",
+      "Carl Herrera"
+    ],
     "coaches": [
       "Francisco “Paco” Diez · entrenador",
       "Carlos Gil · asistente",
       "Delegado de la FVB · nombre por identificar"
     ],
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina.",
+    "rosterNote": "Preselección. Saet y Rada también figuran en la lista preliminar de 1983, pero no tienen debut registrado.",
     "source": "https://scontent.ffdo24-3.fna.fbcdn.net/v/t39.30808-6/557621478_10163253634447378_525087621125305297_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeF99O5v4GkAos0FAsEIJpOdwKi14cl-P4XAqLXhyX4_hd1msRaIIe1bMjMrehqTwrM&_nc_ohc=YOsLEurfRbUQ7kNvwFDsib0&_nc_oc=AdqS1li0KpV3fhXkEzOqEi2lhlN0QI_fhKnBfuVM7L99Fz38SNZKOMs7s7VypeCM3G-bIEf60tb8_P_Y43okXAtz&_nc_zt=23&_nc_ht=scontent.ffdo24-3.fna&_nc_gid=oZwWKIZNqjWFLVnVjvz4Ig&_nc_ss=7b3a8&oh=00_AQX33fqBdeZvLZH2RXE7nwI4unwa4kxj03r2B0spe4gprA&oe=6B2DC948",
     "sourceLabel": "Pedro Marrero · foto y nómina"
   },
@@ -192,15 +205,28 @@
     "year": 1985,
     "file": "1-Seleccion_1986.png",
     "title": "Selección de Venezuela · nómina del Sudamericano 1985",
-    "roster": [],
-    "tournament": "Por identificar",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina.",
+    "roster": [
+      "César Portillo",
+      "José Acosta",
+      "Carl Herrera",
+      "Iván Olivares",
+      "Luis Sosa",
+      "Ramón “Tulo” Rivero",
+      "Felice Parisi",
+      "Armando Palacios",
+      "Jesús Fermín",
+      "Nelson Bompart",
+      "Nelson “Kako” Solórzano",
+      "Gabriel Estaba"
+    ],
+    "tournament": "Sudamericano 1985",
     "result": "4.º lugar entre 8 equipos",
     "coaches": [
       "Pedro Espinoza",
       "Mauricio Johnson"
     ],
-    "sourceLabel": "Nómina y datos aportados por Anyel"
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "era": "80",
@@ -217,14 +243,27 @@
     "year": 1987,
     "file": "Seleccion_1987-Sudamericano.jpg",
     "title": "Selección de Venezuela · Sudamericano 1987",
-    "roster": [],
-    "tournament": "Por identificar",
+    "roster": [
+      "Armando Becker",
+      "Nelson Bompart",
+      "Iván Olivares",
+      "Rostyn González",
+      "José Acosta",
+      "Carl Herrera",
+      "Luis Sosa",
+      "Nelson “Kako” Solórzano",
+      "David Díaz",
+      "Armando Palacios",
+      "Felice Parisi",
+      "Gabriel Estaba"
+    ],
+    "tournament": "Sudamericano 1987",
     "result": "2.º lugar · medalla de plata entre 7 equipos",
     "coaches": [
       "Pedro Espinoza"
     ],
-    "sourceLabel": "Mauricio Tovar · grupo Recordando la Liga Especial de Baloncesto",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina."
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "era": "80",
@@ -254,15 +293,27 @@
     "year": 1989,
     "file": "Seleccion_1989-FIBA-Americas.jpg",
     "title": "Selección de Venezuela · Campeonato FIBA Américas 1989",
-    "tournament": "Por identificar",
-    "roster": [],
+    "tournament": "FIBA Américas 1989",
+    "roster": [
+      "César Portillo",
+      "Iván Olivares",
+      "Carl Herrera",
+      "Armando Palacios",
+      "José Echenique",
+      "Gabriel Estaba",
+      "Armando Becker",
+      "Rostyn González",
+      "Luis Sosa",
+      "David Díaz",
+      "Felice Parisi",
+      "Sam Shepherd"
+    ],
     "result": "4.º lugar entre 12 equipos",
     "coaches": [
       "Jesús Cordovez"
     ],
-    "source": "https://scontent.faep24-1.fna.fbcdn.net/v/t39.30808-6/559481152_10163285105427378_5706047362257611026_n.jpg?stp=dst-jpg_tt6&cstp=mx604x453&ctp=s604x453&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeHJEp0h0IKP3yaGZzNPTXSNmgqlqqJweWuaCqWqonB5a4_b2PcCkFNqer4xezEBFfE&_nc_ohc=gZ_rZ6EoOicQ7kNvwHu9kB9&_nc_oc=Ador5yZMQ1FE3Tt2vcxpkx1mYe3YIPCLawBVh5ESB1YRz5tn7oZdc5MCQPhI0xT0eYTvb3gY7qIhmOp0DdZas7Av&_nc_zt=23&_nc_ht=scontent.faep24-1.fna&_nc_gid=7XDj_5KADNybWqZ9PMysow&_nc_ss=7b3a8&oh=00_AQVZJaHjlQV4DfdMwRpP6cwh9c16kk0AGFrgfIhRy17AHQ&oe=6B2DD30E",
-    "sourceLabel": "Grupo Recordando la Liga Especial de Baloncesto · Mauricio Tovar",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina."
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet"
   },
   {
     "era": "80",
@@ -487,14 +538,27 @@
     "year": 2003,
     "file": "FIBA Americas 2003.jpg",
     "title": "Selección de Venezuela · Campeonato FIBA Américas 2003",
-    "tournament": "Por identificar",
-    "roster": [],
+    "tournament": "FIBA Américas 2003",
+    "roster": [
+      "Heberth Bayona",
+      "Rosmel Blanco",
+      "Roque Osorio",
+      "Miguel Ángel Marriaga",
+      "Luis Julio",
+      "Tomás Aguilera",
+      "Víctor David Díaz",
+      "Oscar Torres",
+      "Carlos Morris",
+      "Ernesto Mijares",
+      "Rafael Guevara",
+      "Diego Guevara"
+    ],
     "result": "5.º lugar entre 10 equipos",
     "coaches": [
       "Néstor Salazar"
     ],
-    "sourceLabel": "Mauricio Tovar · Grupo Recordando la Liga Especial de Baloncesto",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina."
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "era": "00",
@@ -502,21 +566,21 @@
     "file": "Seleccion_Americup_2005_-_Rep_Dominicana.png",
     "title": "AmeriCup · República Dominicana 2005",
     "roster": [
-      "Víctor Díaz",
+      "Víctor David Díaz",
       "Luis Julio",
       "Ernesto Mijares",
       "Richard Lugo",
       "Tomás Aguilera",
-      "Óscar Torres",
+      "Oscar Torres",
+      "Askia Jones",
+      "Miguel Ángel Marriaga",
       "Héctor Romero",
       "Diego Guevara",
-      "Carlos Morris",
-      "Alejandro Quiroz",
-      "Pablo Machado",
-      "Harold Keeling"
+      "Heberth Bayona",
+      "Carlos Morris"
     ],
-    "source": "https://en.wikipedia.org/wiki/2005_FIBA_Americas_Championship_squads",
-    "sourceLabel": "Plantel FIBA Américas 2005",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
     "tournament": "FIBA Américas 2005"
   },
   {
@@ -525,50 +589,49 @@
     "file": "Seleccion_Americup_2005_foto_2.jpg",
     "title": "FIBA Américas 2005 · foto adicional",
     "roster": [
-      "Víctor Díaz",
+      "Víctor David Díaz",
       "Luis Julio",
       "Ernesto Mijares",
       "Richard Lugo",
       "Tomás Aguilera",
-      "Óscar Torres",
+      "Oscar Torres",
+      "Askia Jones",
+      "Miguel Ángel Marriaga",
       "Héctor Romero",
       "Diego Guevara",
-      "Carlos Morris",
-      "Alejandro Quiroz",
-      "Pablo Machado",
-      "Harold Keeling"
+      "Heberth Bayona",
+      "Carlos Morris"
     ],
-    "source": "https://en.wikipedia.org/wiki/2005_FIBA_Americas_Championship_squads",
-    "sourceLabel": "Plantel FIBA Américas 2005",
-    "tournament": "FIBA Américas 2005",
-    "rosterNote": "Foto adicional aportada por Anyel."
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
+    "tournament": "FIBA Américas 2005"
   },
   {
     "era": "00",
     "year": 2006,
     "file": "Suramericano_2006.jpg",
     "title": "Selección de Venezuela · Campeonato Sudamericano 2006",
-    "tournament": "Mundial FIBA 2006",
+    "tournament": "Sudamericano 2006",
     "roster": [
-      "Víctor David Díaz",
-      "Pablo Machado",
-      "Ernesto Mijares",
-      "Richard Lugo",
       "Tomás Aguilera",
-      "Óscar Torres",
-      "Carlos Cedeño",
-      "Miguel Ángel Marriaga",
-      "Gregory Vallenilla",
+      "Oscar Torres",
+      "Víctor David Díaz",
+      "Richard Lugo",
       "Alejandro Barrios",
+      "Pablo Machado",
       "Heberth Bayona",
-      "Carlos Morris"
+      "Gregory Vallenilla",
+      "Carlos Morris",
+      "Ernesto Mijares",
+      "Rafael Guevara",
+      "Héctor Romero"
     ],
     "result": "4.º lugar entre 6 equipos",
     "coaches": [
       "Néstor Salazar"
     ],
-    "sourceLabel": "Plantel Mundial FIBA 2006",
-    "source": "https://www.thebasketballworld.com/fiba_world_cup/2006_roster_venezuela.htm"
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "era": "00",
@@ -600,7 +663,7 @@
     "title": "AmeriCup · 2009",
     "roster": [
       "Greivis Vásquez",
-      "Jesús Centeno",
+      "Jesús Humberto Centeno",
       "José Vargas",
       "Rafael Pérez",
       "Alejandro Barrios",
@@ -624,7 +687,7 @@
     "tournament": "FIBA Américas 2009",
     "roster": [
       "Greivis Vásquez",
-      "Jesús Centeno",
+      "Jesús Humberto Centeno",
       "José Vargas",
       "Rafael Pérez",
       "Alejandro Barrios",
@@ -658,7 +721,7 @@
       "David Cubillán",
       "Héctor Romero",
       "Gregory Vargas",
-      "Jesús Centeno",
+      "Jesús Humberto Centeno",
       "Luis Valera",
       "Rafael Guevara"
     ],
@@ -675,28 +738,50 @@
     "year": 2011,
     "file": "Americup_2011_Mar_del_Plata.jpg",
     "title": "Selección de Venezuela · FIBA Américas 2011",
-    "tournament": "Por identificar",
-    "roster": [],
-    "unpicturedRoster": [
+    "tournament": "FIBA Américas 2011",
+    "roster": [
+      "Windi Graterol",
+      "Néstor Colmenares",
+      "Gregory Echenique",
+      "José Bravo",
+      "José Vargas",
+      "Oscar Torres",
+      "Greivis Vásquez",
+      "Dwight Lewis",
+      "David Cubillán",
+      "Heissler Guillent",
+      "Héctor Romero",
       "Axiers Sucre"
     ],
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina.",
     "result": "5.º lugar entre 10 equipos",
     "coaches": [
       "Eric Musselman"
     ],
-    "sourceLabel": "Nómina y datos aportados por Anyel"
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "era": "10",
     "year": 2012,
     "file": "11-Repechage_olimpico_2012-Caracas.png",
     "title": "Repechaje olímpico en Caracas · 2012",
-    "roster": [],
+    "roster": [
+      "Greivis Vásquez",
+      "David Cubillán",
+      "Gregory Vargas",
+      "John Cox",
+      "Jhornan Zamora",
+      "Oscar Torres",
+      "José Vargas",
+      "Héctor Romero",
+      "Axiers Sucre",
+      "Windi Graterol",
+      "Gregory Echenique",
+      "Miguel Ángel Marriaga"
+    ],
     "tournament": "Repechaje olímpico 2012",
-    "source": "https://www.elimpulso.com/2012/07/02/inicia-el-preolimpico-de-baloncesto/",
-    "sourceLabel": "El Impulso, nómina de 12 anunciada para Caracas 2012",
-    "rosterNote": "La foto identifica el torneo, pero no encontré una nómina final verificable asociada específicamente a esta imagen."
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet"
   },
   {
     "era": "10",
@@ -735,7 +820,7 @@
       "Gregory Vargas",
       "Jhornan Zamora",
       "Néstor Colmenares",
-      "Jesús Centeno",
+      "Jesús Humberto Centeno",
       "Heissler Guillent",
       "Miguel Ruiz",
       "Windi Graterol"
@@ -757,14 +842,14 @@
       "Windi Graterol",
       "Heissler Guillent",
       "Dwight Lewis",
-      "Miguel Marriaga",
-      "Anthony Pérez",
+      "Miguel Ángel Marriaga",
       "Miguel Ruiz",
       "Gregory Vargas",
+      "Javinger Vargas",
       "José Vargas"
     ],
-    "source": "https://www.fiba.basketball/en/news/pr-43-rosters-confirmed-on-eve-of-2015-fiba-americas-championship",
-    "sourceLabel": "Plantel final 2015 FIBA Américas",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
     "tournament": "FIBA Américas 2015"
   },
   {
@@ -773,10 +858,23 @@
     "file": "Sudamericano_2016_foto_oficial.jpg",
     "title": "Foto oficial de Venezuela · Sudamericano 2016",
     "tournament": "Sudamericano 2016",
-    "roster": [],
+    "roster": [
+      "Gregory Echenique",
+      "Dwight Lewis",
+      "Gregory Vargas",
+      "David Cubillán",
+      "José Vargas",
+      "Luis Bethelmy",
+      "Miguel Ruiz",
+      "Windi Graterol",
+      "César García",
+      "Anthony Pérez",
+      "Harol Cazorla",
+      "Néstor Colmenares"
+    ],
     "result": "Campeones sudamericanos",
-    "sourceLabel": "Foto aportada por Anyel",
-    "rosterNote": "No pude confirmar que la foto corresponda al plantel olímpico; la nómina del torneo queda pendiente de una fuente específica."
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet",
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "era": "10",
@@ -806,11 +904,23 @@
     "year": 2016,
     "file": "15-Seleccion_Sudamericano_2016-Campeones.png",
     "title": "Campeones sudamericanos · 2016",
-    "roster": [],
+    "roster": [
+      "Gregory Echenique",
+      "Dwight Lewis",
+      "Gregory Vargas",
+      "David Cubillán",
+      "José Vargas",
+      "Luis Bethelmy",
+      "Miguel Ruiz",
+      "Windi Graterol",
+      "César García",
+      "Anthony Pérez",
+      "Harol Cazorla",
+      "Néstor Colmenares"
+    ],
     "tournament": "Sudamericano 2016",
-    "source": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_baloncesto_de_Venezuela",
-    "sourceLabel": "Plantel del Sudamericano 2016",
-    "rosterNote": "No pude confirmar que la foto corresponda al plantel olímpico; la nómina del torneo queda pendiente de una fuente específica."
+    "source": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "sourceLabel": "Nómina aportada por Anyel, confirmada en La Vinotinto del Básquet"
   },
   {
     "era": "10",

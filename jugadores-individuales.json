@@ -2199,14 +2199,18 @@
     "tournaments": [
       "Sudamericano 2003"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "22 de julio de 2003 · debutante #178",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/history/327-south-american-championship/2698/players/121958-arnaldo-aandres-amundaray-villalba",
     "debutLabel": "Debut oficial confirmado · Venezuela vs. Uruguay · Sudamericano 2003",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1977 · Sucre · 2,01 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-arnaldo-amundaray-anyel.png",
+    "photoPosition": "center top",
+    "photoZoom": "1.5",
+    "photoZoomOrigin": "94% 3%"
   },
   {
     "name": "Arnaldo Jiménez",

@@ -3263,12 +3263,16 @@
     "tournaments": [
       "Sudamericano 1979"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Con uniforme de Guaiqueríes · Foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "14 de abril de 1979 · Sudamericano 1979 · debutante #118",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1954 · Sucre · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-omar-fernandez-anyel.png",
+    "photoPosition": "center top",
+    "photoZoom": "1.3",
+    "photoZoomOrigin": "50% 0%"
   },
   {
     "name": "Orlando Benavides Cisneros",

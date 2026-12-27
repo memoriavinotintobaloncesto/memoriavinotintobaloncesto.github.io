@@ -187,7 +187,7 @@
       "Repechaje olímpico 2012",
       "Sudamericano 2010"
     ],
-    "photo": "assets/player-axiers-sucre-prensa-lpb.png",
+    "photo": "https://purobeisbolybaloncesto.wordpress.com/wp-content/uploads/2015/05/axiers-sucre.jpg",
     "photoSource": "https://purobeisbolybaloncesto.wordpress.com/2015/05/19/anuncian-quinteto-ideal-de-la-lpb-2015/",
     "photoLabel": "Foto: cortesía Prensa LPB · Puro Béisbol y Baloncesto, nota de Tomas Rincon, 19/05/2015",
     "debut": "22 de agosto de 2007 · debutante #186",
@@ -197,9 +197,7 @@
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1978 · Anzoátegui · 1,98 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoPosition": "center top",
-    "photoZoom": "2.3",
-    "photoZoomOrigin": "66% 25%"
+    "photoPosition": "97% top"
   },
   {
     "name": "Brayan González",

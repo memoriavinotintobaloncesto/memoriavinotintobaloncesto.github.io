@@ -1278,13 +1278,13 @@
       "Selección nacional 1978"
     ],
     "name": "Leopoldo Bompart",
-    "photo": "assets/player-leopoldo-bompart-anyel.png",
-    "photoLabel": "Foto aportada por Anyel · copia local",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 181: es el de la derecha, con el 22, según Anyel · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "1 de marzo de 1970 · Centroamericanos y del Caribe 1970 · debutante #83",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1954 · Anzoátegui · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=181"
   },
   {
     "name": "Ludwing Irazábal",
@@ -3182,12 +3182,13 @@
       "Sudamericano 1987",
       "Sudamericano 1989"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto aportada por Anyel · copia local · Identificación: Anyel",
     "debut": "26 de julio de 1985 · Sudamericano 1985 · debutante #134",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1958 · Anzoátegui · 1,95 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-nelson-bompart-anyel.png"
   },
   {
     "name": "Nerio Seijas",

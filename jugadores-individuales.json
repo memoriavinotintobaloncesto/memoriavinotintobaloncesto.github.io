@@ -2484,13 +2484,17 @@
       "Centrobasket 1969",
       "Centroamericanos y del Caribe 1970"
     ],
-    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 219 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
+    "photoLabel": "Foto del grupo de Facebook “Recordando a la Liga Especial de Basketball - Venezuela”, aportada por Anyel · Autor no indicado",
     "debut": "29 de octubre de 1969 · Centrobasket 1969 · debutante #76",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1943",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=219"
+    "photo": "assets/player-paco-diez-anyel.png",
+    "photoSource": "https://www.facebook.com/groups/lev.basketball/",
+    "photoPosition": "center top",
+    "photoZoom": "1.2",
+    "photoZoomOrigin": "45% 0%"
   },
   {
     "name": "Freddy Gómez",

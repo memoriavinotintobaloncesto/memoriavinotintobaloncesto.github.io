@@ -1971,10 +1971,11 @@
     "tournaments": [
       "Centroamericanos y del Caribe 1954"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "5 de marzo de 1954 · Centroamericanos y del Caribe 1954 · debutante #36",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Alejandro Garbiras",
@@ -2029,10 +2030,11 @@
       "Centrobasket 1975",
       "Sudamericano 1977"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "16 de mayo de 1975 · Centrobasket 1975 · debutante #110",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=191"
   },
   {
     "name": "Allison García",
@@ -2073,10 +2075,11 @@
     "tournaments": [
       "Centroamericanos y del Caribe 1954"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "5 de marzo de 1954 · Centroamericanos y del Caribe 1954 · debutante #31",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Antonio “Chingo” Duplat",
@@ -2109,10 +2112,11 @@
       "Centroamericanos y del Caribe 1959",
       "Sudamericano 1961"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "5 de marzo de 1954 · Centroamericanos y del Caribe 1954 · debutante #30",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Arístides Comminakis",
@@ -2129,12 +2133,13 @@
     "tournaments": [
       "Centroamericanos y del Caribe 1954"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "5 de marzo de 1954 · Centroamericanos y del Caribe 1954 · debutante #34",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1933 · Caracas",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Armando Viso",
@@ -2302,12 +2307,13 @@
       "Bolivarianos 1961",
       "Centroamericanos y del Caribe 1962"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "5 de marzo de 1954 · Centroamericanos y del Caribe 1954 · debutante #33",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1935 · Aragua",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Daniel Seijas",
@@ -2347,14 +2353,15 @@
       "Sudamericano 2003",
       "Sudamericano 2004"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en Eurobasket · Autor no indicado · Enlace aportado por Anyel",
     "debut": "23 de julio de 2003 · debutante #179",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/history/327-south-american-championship/2698/players/121961-edgar-orlando-arteaga-ladera",
     "debutLabel": "Debut oficial confirmado · Venezuela vs. Paraguay · Sudamericano 2003",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1976 · Valencia · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.eurobasket.com/photos/Arteaga_Edgar.png"
   },
   {
     "name": "Edgar Barrios",
@@ -2446,12 +2453,13 @@
       "Centrobasket 1969",
       "Centroamericanos y del Caribe 1970"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 219 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "29 de octubre de 1969 · Centrobasket 1969 · debutante #76",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1943",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=219"
   },
   {
     "name": "Freddy Gómez",
@@ -2488,10 +2496,11 @@
     "tournaments": [
       "Bolivarianos 1951"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 165 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "1 de diciembre de 1951 · Bolivarianos 1951 · debutante #27",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=165"
   },
   {
     "name": "Gelvis Thomas",
@@ -2521,10 +2530,11 @@
       "Centroamericanos y del Caribe 1946",
       "Centroamericanos y del Caribe 1954"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "8 de diciembre de 1946 · Centroamericanos y del Caribe 1946 · debutante #12",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Germán “Pototo” Ostos",
@@ -2593,10 +2603,11 @@
       "Centroamericanos y del Caribe 1959",
       "Centroamericanos y del Caribe 1954"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 143 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "1 de diciembre de 1951 · Bolivarianos 1951 · debutante #24",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=143"
   },
   {
     "name": "Gustavo Martínez",
@@ -2670,14 +2681,15 @@
     "tournaments": [
       "FIBA Américas 2007"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en La Vinotinto del Básquet · Autor no indicado",
     "debut": "22 de agosto de 2007 · debutante #188",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/history/184-fiba-americup/3302/players/132337-hernan-salcedo",
     "debutLabel": "Debut oficial confirmado · Venezuela vs. Estados Unidos · FIBA Américas 2007",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1980 · Anzoátegui · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "name": "Hiram Massó",
@@ -2823,10 +2835,11 @@
       "Panamericanos 1955",
       "Sudamericano 1955"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "5 de marzo de 1954 · Centroamericanos y del Caribe 1954 · debutante #32",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "José Anzola",
@@ -2987,27 +3000,29 @@
     "tournaments": [
       "Clasificatorios Mundial 2019"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en La Vinotinto del Básquet · Autor no indicado",
     "debut": "22 de febrero de 2018 · debutante #223",
     "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
     "debutLabel": "Debut confirmado · Venezuela vs. Chile",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1992 · Anzoátegui · 2,00 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "name": "Kevin Palacios",
     "tournaments": [
       "FIBA Américas 2007"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en La Vinotinto del Básquet · Autor no indicado",
     "debut": "22 de agosto de 2007 · debutante #190",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/history/184-fiba-americup/3302/players/142935-kevin-palacios",
     "debutLabel": "Debut oficial confirmado · Venezuela vs. Estados Unidos · FIBA Américas 2007",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1984 · Caracas · 2,03 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "name": "Lancelott Bobb",
@@ -3029,12 +3044,13 @@
       "Clasificatorios Mundial 2019",
       "Clasificatorios AmeriCup 2022"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en La Vinotinto del Básquet · Autor no indicado",
     "debut": "28 de agosto de 2017 · AmeriCup 2017 · debutante #216",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1993 · Carabobo · 2,06 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "name": "Luis González",
@@ -3053,10 +3069,11 @@
       "Panamericanos 1955",
       "Centroamericanos y del Caribe 1959"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 152 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "1 de diciembre de 1951 · Bolivarianos 1951 · debutante #26",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=152"
   },
   {
     "name": "Luis Salas",
@@ -3138,10 +3155,11 @@
       "Centrobasket 1969",
       "Centroamericanos y del Caribe 1970"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "29 de octubre de 1969 · Centrobasket 1969 · debutante #77",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=191"
   },
   {
     "name": "Miguel Salcedo",
@@ -3150,10 +3168,11 @@
       "Centroamericanos y del Caribe 1954",
       "Sudamericano 1955"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "1 de diciembre de 1951 · Bolivarianos 1951 · debutante #29",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Nelson Bompart",
@@ -3289,12 +3308,13 @@
       "Centrobasket 1975",
       "Sudamericano 1979"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "22 de agosto de 1970 · Bolivarianos 1970 · debutante #92",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1949 · Anzoátegui",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=191"
   },
   {
     "name": "Pedro Terán",
@@ -3323,10 +3343,11 @@
       "Centroamericanos y del Caribe 1962",
       "Centrobasket 1969"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "6 de enero de 1959 · Centroamericanos y del Caribe 1959 · debutante #51",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=191"
   },
   {
     "name": "Rafael Rodríguez",
@@ -3367,10 +3388,11 @@
       "Centrobasket 1973",
       "Sudamericano 1977"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "17 de septiembre de 1973 · Centrobasket 1973 · debutante #103",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=191"
   },
   {
     "name": "Raúl Machado",
@@ -3393,10 +3415,11 @@
       "Bolivarianos 1951",
       "Centroamericanos y del Caribe 1954"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares · Identificación por confirmar",
     "debut": "8 de diciembre de 1946 · Centroamericanos y del Caribe 1946 · debutante #14",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Richard Wikelman",
@@ -3435,10 +3458,11 @@
       "Centroamericanos y del Caribe 1954",
       "Sudamericano 1955"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 137 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "5 de marzo de 1954 · Centroamericanos y del Caribe 1954 · debutante #35",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=137"
   },
   {
     "name": "Silverio Leal",
@@ -3463,10 +3487,11 @@
       "Panamericanos 1955",
       "Bolivarianos 1951"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 143 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "8 de diciembre de 1946 · Centroamericanos y del Caribe 1946 · debutante #18",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=143"
   },
   {
     "name": "Tierno Gómez",

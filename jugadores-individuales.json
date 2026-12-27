@@ -72,9 +72,10 @@
     ],
     "photo": "assets/player-anyelo-cisneros.png",
     "photoLabel": "Foto aportada por Anyel · fondo modificado",
-    "debut": "29 de junio de 2021",
+    "debut": "29 de junio de 2021 · debutante #234",
     "debutLabel": "Debut confirmado · Preolímpico de Kaunas",
-    "debutSource": "https://focoinformativo.site/venezuela-pierde-76-65-ante-lituania-en-el-arranque-del-repechaje-olimpico-del-baloncesto/"
+    "debutSource": "https://focoinformativo.site/venezuela-pierde-76-65-ante-lituania-en-el-arranque-del-repechaje-olimpico-del-baloncesto/",
+    "debutNumberSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html"
   },
   {
     "tournaments": [],
@@ -212,7 +213,11 @@
     ],
     "photo": "assets/player-carlos-lopez-fiba-headshot.jpg",
     "photoSource": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_300,c_fill/q_auto/f_auto/.headshot--person_249112?buster=20808",
-    "photoLabel": "FIBA · copia local del retrato de jugador"
+    "photoLabel": "FIBA · copia local del retrato de jugador",
+    "debut": "4 de septiembre de 2022 · debutante #240",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Estados Unidos · AmeriCup 2022",
+    "debutDateSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249749/con-17-anos-y-ante-estados-unidos-debuto-esta-futura-estrella-del-basquet-criollo.html"
   },
   {
     "name": "Carlos Morris",
@@ -342,7 +347,11 @@
     ],
     "photo": "assets/player-edgar-martinez-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2kmKdwnljpQTCirc78HSoE4ZFTs1KA10bvLDdXyD71b01Wj_7kZWbT8c&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "26 de noviembre de 2021 · debutante #235",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Panamá",
+    "debutDateSource": "https://www.liderendeportes.com/basketball/petare-martinez-una-promesa-nacida-en-jose-felix-ribas/"
   },
   {
     "name": "Edson Tovar",
@@ -360,14 +369,20 @@
     ],
     "photo": "assets/player-edwin-mijares-local.jpg",
     "photoSource": "https://noticias.avsphotoreport.com/baloncesto/edwin-mijares-jugara-su-quinto-torneo-oficial-con-la-seleccion-de-venezuela/",
-    "photoLabel": "FVB · foto de selección, vía AVS Photo Report"
+    "photoLabel": "FVB · foto de selección, vía AVS Photo Report",
+    "debut": "24 de noviembre de 2017 · debutante #217",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Colombia"
   },
   {
     "photoLabel": "Copia local · imagen aportada por Anyel",
     "name": "Elder Giménez",
     "tournaments": [],
     "photo": "assets/player-elder-gimenez-anyel.jpg",
-    "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0e5ZDbIBfoH1y5KahFOARzgk5zZCLTHnFrWJ4TZRYKxR0oIeSXG5U_Gc&s=10"
+    "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0e5ZDbIBfoH1y5KahFOARzgk5zZCLTHnFrWJ4TZRYKxR0oIeSXG5U_Gc&s=10",
+    "debut": "24 de noviembre de 2017 · debutante #218",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Colombia"
   },
   {
     "name": "Elián Centeno",
@@ -377,7 +392,11 @@
     ],
     "photo": "assets/player-elian-centeno-fiba-headshot.jpg",
     "photoSource": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_400,c_fill/q_auto/f_auto/.headshot--person_289841?buster=20808",
-    "photoLabel": "FIBA · copia local del retrato de jugador"
+    "photoLabel": "FIBA · copia local del retrato de jugador",
+    "debut": "2 de septiembre de 2022 · debutante #238",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Panamá · AmeriCup 2022",
+    "debutDateSource": "https://reports.fiba.basketball/reports/2022/FIBA%20AmeriCup/2022-09-02/C2_VEN_PAN/boxscore_C2_VEN_PAN_20220902.pdf"
   },
   {
     "photoLabel": "Copia local · imagen aportada por Anyel",
@@ -434,9 +453,10 @@
     "photo": "assets/player-fabrizio-pugliatti-anyel.jpg",
     "photoSource": "https://pbs.twimg.com/media/F2JuuEGXMAI0JVh.jpg",
     "photoLabel": "Copia local · imagen aportada por Anyel",
-    "debut": "3 de julio de 2022 · debutante #234",
+    "debut": "3 de julio de 2022 · debutante #236",
     "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/246171/la-joven-promesa-que-debuto-en-la-seleccion-de-baloncesto-frente-a-paraguay.html",
-    "debutLabel": "Debut confirmado · jugó al menos un segundo"
+    "debutLabel": "Debut confirmado · jugó al menos un segundo",
+    "debutNumberSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html"
   },
   {
     "name": "Felice Parisi",
@@ -458,9 +478,10 @@
     ],
     "photo": "assets/player-fernando-fuenmayor.png",
     "photoLabel": "Foto aportada por Anyel · fondo modificado",
-    "debut": "2 de septiembre de 2022",
+    "debut": "2 de septiembre de 2022 · debutante #239",
     "debutLabel": "Debut confirmado · Venezuela vs. Panamá",
-    "debutSource": "https://www.sehablabasket.com/2022/09/primer-paso-venezuela-vencio-panama-en.html"
+    "debutSource": "https://www.sehablabasket.com/2022/09/primer-paso-venezuela-vencio-panama-en.html",
+    "debutNumberSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html"
   },
   {
     "name": "Francisco Centeno",
@@ -509,9 +530,10 @@
     "photoLabel": "FIBA · perfil y homenaje",
     "stat": "Mundial 2023: promedió 12,4 puntos por partido.",
     "statSource": "https://www.fiba.basketball/en/news/venezuela-s-young-star-garly-sojo-passes-away",
-    "debut": "29 de junio de 2021",
+    "debut": "29 de junio de 2021 · debutante #233",
     "debutLabel": "Debut confirmado · Preolímpico de Kaunas",
-    "debutSource": "https://www.fiba.basketball/en/news/venezuela-s-young-star-garly-sojo-passes-away"
+    "debutSource": "https://www.fiba.basketball/en/news/venezuela-s-young-star-garly-sojo-passes-away",
+    "debutNumberSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html"
   },
   {
     "name": "Gregory Echenique",
@@ -744,14 +766,22 @@
       "AmeriCup 2025"
     ],
     "photo": "assets/player-jose-ascanio.png",
-    "photoLabel": "Foto aportada por Anyel · fondo modificado"
+    "photoLabel": "Foto aportada por Anyel · fondo modificado",
+    "debut": "22 de febrero de 2018 · debutante #220",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Chile",
+    "debutDateSource": "https://www.fiba.basketball/es/basketballworldcup/2019/americas-qualifiers/game/2202/Venezuela-Chile"
   },
   {
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGSfOIBMJRxG9aXLBjZZ7jLNL2XCEo8hfi8btoVFz0p1AI3oukdd_fjCNd&s=10",
     "tournaments": [],
     "name": "José Bracho",
     "photoLabel": "Copia local · imagen aportada por Anyel",
-    "photo": "assets/player-jose-bracho-anyel.jpg"
+    "photo": "assets/player-jose-bracho-anyel.jpg",
+    "debut": "22 de febrero de 2018 · debutante #221",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Chile",
+    "debutDateSource": "https://www.fiba.basketball/es/basketballworldcup/2019/americas-qualifiers/game/2202/Venezuela-Chile"
   },
   {
     "name": "José Bravo",
@@ -787,7 +817,10 @@
     "photoLabel": "Copia local · imagen aportada por Anyel",
     "tournaments": [],
     "name": "José Rodríguez",
-    "photo": "assets/player-jose-rodriguez-anyel.jpg"
+    "photo": "assets/player-jose-rodriguez-anyel.jpg",
+    "debut": "24 de noviembre de 2017 · debutante #219",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Colombia"
   },
   {
     "name": "José Sojo",
@@ -853,7 +886,11 @@
     ],
     "photo": "assets/player-kender-urbina-fiba-headshot.jpg",
     "photoSource": "https://assets.fiba.basketball/image/upload/w_2800/c_pad,ar_12:10/c_pad,ar_10:12/ar_10:12,c_crop,g_face,z_0.25/e_trim/c_lpad,ar_1:1/w_2800/w_2200,h_2000,c_crop,x_300/w_400,c_fill/q_auto/f_auto/.headshot--person_319025?buster=20808",
-    "photoLabel": "FIBA · copia local del retrato de jugador"
+    "photoLabel": "FIBA · copia local del retrato de jugador",
+    "debut": "4 de septiembre de 2022 · debutante #241",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Estados Unidos · AmeriCup 2022",
+    "debutDateSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249749/con-17-anos-y-ante-estados-unidos-debuto-esta-futura-estrella-del-basquet-criollo.html"
   },
   {
     "tournaments": [
@@ -996,7 +1033,11 @@
     "photoSource": "https://www.playmakerstats.com/player/michael-carrera/744238",
     "stat": "Preolímpico 2021: 13,7 puntos y 8 rebotes por partido.",
     "statSource": "https://www.fiba.basketball/en/players/170075-michael-carrera",
-    "photoLabel": "Copia local · foto aportada por Anyel"
+    "photoLabel": "Copia local · foto aportada por Anyel",
+    "debut": "29 de junio de 2018 · debutante #224",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Brasil",
+    "debutDateSource": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2019-americas-qualifiers-10762/teams/venezuela/170075-michael-carrera"
   },
   {
     "name": "Miguel Ángel Marriaga",
@@ -1021,7 +1062,11 @@
       "AmeriCup 2022"
     ],
     "photo": "assets/player-miguel-bolivar-anyel.png",
-    "photoLabel": "Foto aportada por Anyel · uniforme de Venezuela"
+    "photoLabel": "Foto aportada por Anyel · uniforme de Venezuela",
+    "debut": "2 de septiembre de 2022 · debutante #237",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Panamá · AmeriCup 2022",
+    "debutDateSource": "https://reports.fiba.basketball/reports/2022/FIBA%20AmeriCup/2022-09-02/C2_VEN_PAN/boxscore_C2_VEN_PAN_20220902.pdf"
   },
   {
     "name": "Miguel Ruiz",
@@ -1308,6 +1353,10 @@
     ],
     "photo": "assets/player-yohanner-sifontes-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiBR4pgFBYoQpzhCBC319DjNtc0VPft5fmlAFO_gZQY2Fkk-FFP0tuDNB_n3tZWPbhyihwU_xuaiVB6U6o06oMEI3erT8iPpIJ-mVPvw&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "22 de febrero de 2018 · debutante #223",
+    "debutSource": "https://meridiano.net/baloncesto/baloncesto-venezolano/249897/los-nuevos-rostros-de-fernando-duro.html",
+    "debutLabel": "Debut confirmado · Venezuela vs. Chile",
+    "debutDateSource": "https://www.fiba.basketball/es/basketballworldcup/2019/americas-qualifiers/game/2202/Venezuela-Chile"
   }
 ]

@@ -160,13 +160,17 @@
     "tournaments": [
       "FIBA Américas 2005"
     ],
-    "photo": "assets/player-askia-jones-anyel.png",
-    "photoLabel": "Copia local · foto aportada por Anyel",
+    "photo": "assets/player-askia-jones-anyel-2.png",
+    "photoSource": "https://www.facebook.com/groups/lev.basketball/",
+    "photoLabel": "Foto del grupo de Facebook “Recordando a la Liga Especial de Basketball - Venezuela”, aportada por Anyel · Autor no indicado",
     "debut": "12 de agosto de 2005 · Bolivarianos 2005 · debutante #184",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1971 · Estados Unidos · 1,96 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "30% top",
+    "photoZoom": "1.3",
+    "photoZoomOrigin": "48% 0%"
   },
   {
     "name": "Axiers Sucre",

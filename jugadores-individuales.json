@@ -2877,12 +2877,13 @@
       "Sudamericano 1987",
       "Panamericanos 1987"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Recorte de la foto de la preselección en Springfield, 1982 · Foto y nómina: Pedro Marrero · Jugador identificado por Anyel",
     "debut": "21 de septiembre de 1981 · Centrobasket 1981 · debutante #124",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1957 · Monagas · 2,04 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-jose-acosta-1982.png"
   },
   {
     "name": "José Ángel Hernández",

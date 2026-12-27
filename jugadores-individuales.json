@@ -3061,7 +3061,7 @@
     "tournaments": [
       "FIBA Américas 2007"
     ],
-    "photoLabel": "Foto en La Vinotinto del Básquet · Autor no indicado",
+    "photoLabel": "Foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "22 de agosto de 2007 · debutante #190",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/history/184-fiba-americup/3302/players/142935-kevin-palacios",
@@ -3069,7 +3069,10 @@
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1984 · Caracas · 2,03 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "photo": "assets/player-kevin-palacios-anyel.png",
+    "photoPosition": "center top",
+    "photoZoom": "1.5",
+    "photoZoomOrigin": "86% 0%"
   },
   {
     "name": "Lancelott Bobb",

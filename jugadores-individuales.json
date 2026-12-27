@@ -1244,19 +1244,6 @@
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
-    "name": "Juan Coronado",
-    "photoLabel": "El Sol de Margarita · copia local",
-    "photo": "assets/player-juan-coronado-anyel.jpg",
-    "photoSource": "https://elsoldemargarita.com.ve/uploads/images/2016/05/12/JuanCoronado_DN.jpg",
-    "tournaments": [
-      "Preselección 2012 y 2016"
-    ],
-    "noDebut": true,
-    "firstTournament": "amistosos de 2012 (vs. Chile)",
-    "firstSource": "https://www.sehablabasket.com/2012/05/juan-coronado-progresando-con-la.html",
-    "firstSourceLabel": "Se Habla Basket"
-  },
-  {
     "name": "Juan Herrera",
     "tournaments": [
       "Sudamericano 2010"
@@ -2062,17 +2049,6 @@
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
-    "name": "Álvaro Mejías",
-    "tournaments": [
-      "Sudamericano 1989"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Sudamericano 1989 · Ecuador",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=221",
-    "firstSourceLabel": "Bajo el aro, p. 221",
-    "noDebut": true
-  },
-  {
     "name": "Amber Marín",
     "tournaments": [
       "Sudamericano 2008"
@@ -2308,17 +2284,6 @@
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
-    "name": "César Perdomo",
-    "tournaments": [
-      "Centroamericanos y del Caribe 1946"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Centroamericanos y del Caribe 1946 · Barranquilla",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=112",
-    "firstSourceLabel": "Bajo el aro, p. 112",
-    "noDebut": true
-  },
-  {
     "name": "Cirilo Robinson",
     "tournaments": [
       "Centrobasket 1971"
@@ -2414,17 +2379,6 @@
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
-    "name": "Eduardo Crespo (1946)",
-    "tournaments": [
-      "Centroamericanos y del Caribe 1946"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Centroamericanos y del Caribe 1946 · Barranquilla",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=112",
-    "firstSourceLabel": "Bajo el aro, p. 112",
-    "noDebut": true
-  },
-  {
     "name": "Eduardo Crespo (1993)",
     "tournaments": [
       "Sudamericano 1993",
@@ -2487,17 +2441,6 @@
     "debut": "1 de marzo de 1970 · Centroamericanos y del Caribe 1970 · debutante #84",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
-  },
-  {
-    "name": "Florentino González",
-    "tournaments": [
-      "Centroamericanos y del Caribe 1962"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Centroamericanos y del Caribe 1962 · Kingston",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=171",
-    "firstSourceLabel": "Bajo el aro, p. 171",
-    "noDebut": true
   },
   {
     "name": "Francisco “Paco” Diez",
@@ -2824,18 +2767,6 @@
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
-    "name": "Jorge Herrera",
-    "tournaments": [
-      "Centroamericanos y del Caribe 1959",
-      "Centroamericanos y del Caribe 1962"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Centroamericanos y del Caribe 1959 · Caracas",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=156",
-    "firstSourceLabel": "Bajo el aro, p. 156",
-    "noDebut": true
-  },
-  {
     "name": "Jorge “Tuqueque” Requena",
     "tournaments": [
       "Centroamericanos y del Caribe 1946"
@@ -2975,17 +2906,6 @@
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
-    "name": "José Rafael Párraga",
-    "tournaments": [
-      "Centroamericanos y del Caribe 1938"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Centroamericanos y del Caribe 1938 · Panamá",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=100",
-    "firstSourceLabel": "Bajo el aro, p. 100",
-    "noDebut": true
-  },
-  {
     "name": "José “Pepe” Rivero",
     "tournaments": [
       "Centroamericanos y del Caribe 1938"
@@ -2994,29 +2914,6 @@
     "debut": "1938 · Centroamericanos y del Caribe 1938 · debutante #6",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
-  },
-  {
-    "name": "José Romero",
-    "tournaments": [
-      "Sudamericano 1961",
-      "Centroamericanos y del Caribe 1962"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Sudamericano 1961 · Brasil",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=170",
-    "firstSourceLabel": "Bajo el aro, pp. 170-171",
-    "noDebut": true
-  },
-  {
-    "name": "José Villa",
-    "tournaments": [
-      "Centroamericanos y del Caribe 1962"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Centroamericanos y del Caribe 1962 · Kingston",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=171",
-    "firstSourceLabel": "Bajo el aro, p. 171",
-    "noDebut": true
   },
   {
     "name": "Juan B. Cáceres",
@@ -3076,17 +2973,6 @@
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1951 · Caracas",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
-  },
-  {
-    "name": "Julio Sánchez",
-    "tournaments": [
-      "Centroamericanos y del Caribe 1962"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Centroamericanos y del Caribe 1962 · Kingston",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=171",
-    "firstSourceLabel": "Bajo el aro, p. 171",
-    "noDebut": true
   },
   {
     "name": "Julio Webel",
@@ -3348,17 +3234,6 @@
     "debut": "1 de diciembre de 1951 · Bolivarianos 1951 · debutante #25",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
-  },
-  {
-    "name": "Pablo Rodríguez",
-    "tournaments": [
-      "Sudamericano 1961"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "Sudamericano 1961 · Brasil",
-    "firstSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=170",
-    "firstSourceLabel": "Bajo el aro, pp. 170-171",
-    "noDebut": true
   },
   {
     "name": "Pablo Tovar",

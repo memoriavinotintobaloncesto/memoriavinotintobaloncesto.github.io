@@ -1249,11 +1249,12 @@
     "photo": "assets/player-juan-coronado-anyel.jpg",
     "photoSource": "https://elsoldemargarita.com.ve/uploads/images/2016/05/12/JuanCoronado_DN.jpg",
     "tournaments": [
-      "Preselección · Sudamericano 2016"
+      "Preselección 2012 y 2016"
     ],
-    "debut": "25 de mayo de 2012 · número histórico pendiente",
-    "debutSource": "https://www.sehablabasket.com/2012/05/juan-coronado-progresando-con-la.html",
-    "debutLabel": "Debut confirmado · jugó al menos un segundo"
+    "noDebut": true,
+    "firstTournament": "amistosos de 2012 (vs. Chile)",
+    "firstSource": "https://www.sehablabasket.com/2012/05/juan-coronado-progresando-con-la.html",
+    "firstSourceLabel": "Se Habla Basket"
   },
   {
     "name": "Juan Herrera",
@@ -2874,7 +2875,7 @@
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
-    "name": "José Ángel",
+    "name": "José Ángel Hernández",
     "tournaments": [
       "FIBA Américas 1997"
     ],
@@ -2883,7 +2884,8 @@
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1969 · Miranda · 2,04 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "debutDateSource": "https://www.fiba.basketball/en/players/145713-jose-angel-hernandez"
   },
   {
     "name": "José Aníbal Jiménez",
@@ -2916,17 +2918,6 @@
     "debut": "4 de diciembre de 1981 · Bolivarianos 1981 · debutante #125",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
-  },
-  {
-    "name": "José Hernández",
-    "tournaments": [
-      "FIBA Américas 1997"
-    ],
-    "photoLabel": "Foto por buscar",
-    "firstTournament": "FIBA Américas 1997 · Uruguay",
-    "firstSource": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_baloncesto_de_Venezuela",
-    "firstSourceLabel": "Wikipedia, nómina",
-    "noDebut": true
   },
   {
     "name": "José Joaquín “Papá” Carrillo",

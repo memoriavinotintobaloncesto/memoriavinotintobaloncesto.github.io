@@ -33,7 +33,12 @@
     ],
     "photo": "assets/player-alexander-nelcha-local.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS66cAWluLK1U8ECyXaGVScqxzk7vwqGdxbH0R-Ki27OLirEI0i8Vzpsw&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "8 de agosto de 1990",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2011/06/camaguey-y-la-generacion-dorada.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Yugoslavia · Mundial 1990",
+    "debutDateSource": "https://www.fiba.basketball/en/history/201-fiba-basketball-world-cup/2508/players/107567-angel-alexander-nelcha"
   },
   {
     "photoLabel": "Enlace Deportivo · copia local",
@@ -196,7 +201,12 @@
     ],
     "photo": "assets/player-carlos-cedeno-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQge5MHle4BGcVnc3HwUiWoiOzAhg5oRG9qpqxYMzqXpw&s",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "19 de agosto de 2006",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2012/04/rumbo-al-repechaje-los-jovenes-en-la.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Líbano · Mundial 2006",
+    "debutDateSource": "https://www.fiba.basketball/en/history/201-fiba-basketball-world-cup/2941/players/142934-carlos-cedeno"
   },
   {
     "name": "Carlos Fulda",
@@ -475,7 +485,11 @@
     ],
     "photo": "assets/player-ernesto-mijares-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ-YLRk_UqKF-n-FS7mfH1ODpSWxMykyqdM029uM8q5A&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "21 de agosto de 1997",
+    "debutType": "oficial",
+    "debutSource": "https://www.fiba.basketball/en/history/184-fiba-americup/2094/players/121969-yumerving-ernesto-mijares-luna",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Estados Unidos · FIBA Américas 1997"
   },
   {
     "name": "Fabrizio Pugliatti",
@@ -518,11 +532,16 @@
   {
     "name": "Francisco Centeno",
     "tournaments": [
-      "Sudamericano 2010"
+      "Sudamericano 2012"
     ],
     "photo": "assets/player-francisco-centeno-anyel.png",
     "photoSource": null,
-    "photoLabel": "Foto aportada por Anyel · copia local"
+    "photoLabel": "Foto aportada por Anyel · copia local",
+    "debut": "18 de junio de 2012",
+    "debutType": "oficial",
+    "debutSource": "https://www.sehablabasket.com/2012/06/todo-listo-para-el-suramericano.html",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Chile · Sudamericano 2012",
+    "debutDateSource": "https://www.fiba.basketball/en/events/south-american-championship-for-men-7019/teams/venezuela/146826-francisco-jose-centeno-eligon"
   },
   {
     "name": "Franger Pirela",
@@ -591,7 +610,11 @@
     "photo": "assets/player-gregory-vallenilla-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRPSvZtbqvkauHzoCzqhwFGJHxOjJ_ZZLH2B77WD1gfw&s=10",
     "photoLabel": "Copia local · fuente registrada",
-    "deceased": true
+    "deceased": true,
+    "debut": "23 de julio de 2003",
+    "debutType": "oficial",
+    "debutSource": "https://www.fiba.basketball/en/history/327-south-american-championship/2698/players/144618-gregory-vallenilla",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Paraguay · Sudamericano 2003"
   },
   {
     "name": "Gregory Vargas",
@@ -690,7 +713,11 @@
     "position": "Ala-pívot",
     "photo": "assets/player-hector-romero-local.jpg",
     "photoSource": "https://www.fiba.basketball/en/news/ven-romero-continues-to-wait",
-    "photoLabel": "FIBA · foto de partido"
+    "photoLabel": "FIBA · foto de partido",
+    "debut": "29 de agosto de 2002",
+    "debutType": "oficial",
+    "debutSource": "https://www.fiba.basketball/en/history/201-fiba-basketball-world-cup/2669/players/132335-hector-orlando-romero-rivas",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Argentina · Mundial 2002"
   },
   {
     "name": "Heissler Guillent",
@@ -1073,7 +1100,11 @@
       "FIBA Américas 2005"
     ],
     "photo": "assets/player-luis-julio-anyel.png",
-    "photoLabel": "Copia local · foto aportada por Anyel"
+    "photoLabel": "Copia local · foto aportada por Anyel",
+    "debut": "22 de julio de 2003",
+    "debutType": "oficial",
+    "debutSource": "https://www.fiba.basketball/en/history/327-south-american-championship/2698/players/132336-luis-julio",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Uruguay · Sudamericano 2003"
   },
   {
     "name": "Luis Lairet",
@@ -1305,7 +1336,11 @@
     ],
     "photo": "assets/player-rafael-guevara-instagram.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWXLu2k6IcZEDSTrJ7PU7TT6EOt0fNIsk3c-JjWhwjis4CtUGxrGJpkGY&s=10",
-    "photoLabel": "Instagram de Rafael Guevara · copia local"
+    "photoLabel": "Instagram de Rafael Guevara · copia local",
+    "debut": "22 de julio de 2003",
+    "debutType": "oficial",
+    "debutSource": "https://www.fiba.basketball/en/history/327-south-american-championship/2698/players/141613-rafael-alberto-guevara",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Uruguay · Sudamericano 2003"
   },
   {
     "name": "Rafael Pérez",
@@ -1370,7 +1405,11 @@
     ],
     "photo": "assets/player-rosmel-blanco-anyel.jpg",
     "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrUrBH93nEBYYPLIu3KhYSOoOGAyhjAkUYZkgZa-jtUJY_KOFaqCumOFt6&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel"
+    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "debut": "22 de julio de 2003",
+    "debutType": "oficial",
+    "debutSource": "https://www.fiba.basketball/en/history/327-south-american-championship/2698/players/141701-rosmel-leonel-blanco-pantoja",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Uruguay · Sudamericano 2003"
   },
   {
     "name": "Rostyn González",
@@ -1401,11 +1440,14 @@
     "tournaments": [
       "FIBA Américas 2005",
       "Mundial FIBA 2002",
-      "Mundial FIBA 2006",
-      "Sudamericano 2001"
+      "Mundial FIBA 2006"
     ],
     "photo": "assets/player-tomas-aguilera-getty.jpg",
-    "photoLabel": "Getty Images · copia local de imagen aportada por Anyel"
+    "photoLabel": "Getty Images · copia local de imagen aportada por Anyel",
+    "debut": "29 de agosto de 2002",
+    "debutType": "oficial",
+    "debutSource": "https://www.fiba.basketball/en/history/201-fiba-basketball-world-cup/2669/players/141615-tomas-aguilera",
+    "debutLabel": "Debut oficial confirmado · Venezuela vs. Argentina · Mundial 2002"
   },
   {
     "name": "Víctor David Díaz",

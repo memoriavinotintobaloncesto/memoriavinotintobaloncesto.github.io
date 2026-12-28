@@ -149,6 +149,7 @@
   },
   {
     "name": "Armando Palacios",
+    "photoSmall": true,
     "tournaments": [
       "Juegos Panamericanos 1983",
       "Premundial de las Américas · México 1989",
@@ -1164,6 +1165,7 @@
   },
   {
     "name": "José Echenique",
+    "photoSmall": true,
     "tournaments": [
       "Mundial FIBA 1990",
       "Premundial de las Américas · México 1989",
@@ -1987,6 +1989,7 @@
   },
   {
     "name": "Aldo Ricci",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1954"
     ],
@@ -2055,6 +2058,7 @@
   },
   {
     "name": "Alí Machado",
+    "photoSmall": true,
     "tournaments": [
       "Centrobasket 1975",
       "Sudamericano 1977"
@@ -2111,6 +2115,7 @@
   },
   {
     "name": "Antonio Bolaños",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1954"
     ],
@@ -2145,6 +2150,7 @@
   },
   {
     "name": "Arcadio Silva",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1954",
       "Panamericanos 1955",
@@ -2171,6 +2177,7 @@
   },
   {
     "name": "Armando Naranjo",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1954"
     ],
@@ -2344,6 +2351,7 @@
   },
   {
     "name": "Clifford “Mauricio” Johnson",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1954",
       "Panamericanos 1955",
@@ -2547,6 +2555,7 @@
   },
   {
     "name": "Gastón Portillo",
+    "photoSmall": true,
     "tournaments": [
       "Bolivarianos 1951"
     ],
@@ -2581,6 +2590,7 @@
   },
   {
     "name": "Germán Garrido",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1946",
       "Centroamericanos y del Caribe 1954"
@@ -2682,6 +2692,7 @@
   },
   {
     "name": "Héctor “Oreja” García",
+    "photoSmall": true,
     "tournaments": [
       "Centrobasket 1975",
       "Sudamericano 1977",
@@ -2803,6 +2814,7 @@
   },
   {
     "name": "Jesús Cordovez",
+    "photoSmall": true,
     "tournaments": [
       "Centrobasket 1975"
     ],
@@ -2820,6 +2832,7 @@
   },
   {
     "name": "Jesús Fermín",
+    "photoSmall": true,
     "tournaments": [
       "Sudamericano 1985"
     ],
@@ -2892,6 +2905,7 @@
   },
   {
     "name": "José Ángel Hernández",
+    "photoSmall": true,
     "tournaments": [
       "FIBA Américas 1997"
     ],
@@ -2910,6 +2924,7 @@
   },
   {
     "name": "José Aníbal Jiménez",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1954",
       "Panamericanos 1955",
@@ -2957,6 +2972,7 @@
   },
   {
     "name": "José López",
+    "photoSmall": true,
     "tournaments": [
       "Centrobasket 1975"
     ],
@@ -3025,6 +3041,7 @@
   },
   {
     "name": "Juan Grahovac",
+    "photoSmall": true,
     "tournaments": [
       "Centrobasket 1975",
       "Panamericanos 1975"
@@ -3107,6 +3124,7 @@
   },
   {
     "name": "Kevin Palacios",
+    "photoSmall": true,
     "tournaments": [
       "FIBA Américas 2007"
     ],
@@ -3273,6 +3291,7 @@
   },
   {
     "name": "Miguel Salcedo",
+    "photoSmall": true,
     "tournaments": [
       "Bolivarianos 1951",
       "Centroamericanos y del Caribe 1954",
@@ -3329,6 +3348,7 @@
   },
   {
     "name": "Omar Fernández",
+    "photoSmall": true,
     "tournaments": [
       "Sudamericano 1979"
     ],
@@ -3396,6 +3416,7 @@
   },
   {
     "name": "Pedro “Camagüey” Espinoza",
+    "photoSmall": true,
     "tournaments": [
       "Bolivarianos 1961",
       "Centroamericanos y del Caribe 1962"
@@ -3427,6 +3448,7 @@
   },
   {
     "name": "Pedro Scott",
+    "photoSmall": true,
     "tournaments": [
       "Bolivarianos 1970",
       "Centrobasket 1971",
@@ -3513,6 +3535,7 @@
   },
   {
     "name": "Raúl Cabrera",
+    "photoSmall": true,
     "tournaments": [
       "Centrobasket 1973",
       "Sudamericano 1977"
@@ -3526,6 +3549,7 @@
   },
   {
     "name": "Raúl Machado",
+    "photoSmall": true,
     "tournaments": [
       "Bolivarianos 1970",
       "Centrobasket 1971",
@@ -3545,6 +3569,7 @@
   },
   {
     "name": "René Luna",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1946",
       "Bolivarianos 1951",
@@ -3590,6 +3615,7 @@
   },
   {
     "name": "Rodrigo “Rudy” Ortiz",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1954",
       "Sudamericano 1955"
@@ -3603,6 +3629,7 @@
   },
   {
     "name": "Silverio Leal",
+    "photoSmall": true,
     "tournaments": [
       "Bolivarianos 1977",
       "Centroamericanos y del Caribe 1978",
@@ -3672,6 +3699,7 @@
   },
   {
     "name": "Víctor Mora",
+    "photoSmall": true,
     "tournaments": [
       "Bolivarianos 1970",
       "Centrobasket 1971",

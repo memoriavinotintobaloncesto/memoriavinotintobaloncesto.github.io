@@ -3279,11 +3279,13 @@
   },
   {
     "name": "Miguel López",
+    "photoSmall": true,
     "tournaments": [
       "Centrobasket 1969",
       "Centroamericanos y del Caribe 1970"
     ],
-    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
+    "photo": "player-miguel-lopez-bajo-el-aro.jpg",
+    "photoLabel": "Foto del libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "29 de octubre de 1969 · Centrobasket 1969 · debutante #77",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
@@ -3489,12 +3491,14 @@
   },
   {
     "name": "Rafael “Tarzán” Herrera",
+    "photoSmall": true,
     "tournaments": [
       "Centroamericanos y del Caribe 1959",
       "Centroamericanos y del Caribe 1962",
       "Centrobasket 1969"
     ],
-    "photoLabel": "Foto en el libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
+    "photo": "player-tarzan-herrera-bajo-el-aro.jpg",
+    "photoLabel": "Foto del libro “Bajo el aro” (Banesco, 2024), p. 191 · Autores: Javier González, Carlos Figueroa Ruiz y Williams Brito · Fotografías: Colección Promociones Deportivas Batey57 y colecciones particulares",
     "debut": "6 de enero de 1959 · Centroamericanos y del Caribe 1959 · debutante #51",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",

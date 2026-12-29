@@ -3866,18 +3866,25 @@ window.goatcounter={endpoint:'https://memoriavinotintobaloncesto.goatcounter.com
 function countEvent(path,title){try{window.goatcounter.count?.({path,title,event:true})}catch(error){console.warn('Medidor:',error)}}
 const sectionNames={inicio:'Inicio',archivo:'Videos',fotos:'Fotos selecciones','fotos-individuales':'Fotos individuales',decadas:'Décadas',proyecto:'El proyecto',contacto:'Contacto','fuentes-debut':'Fuentes del debut'};
 const eraNames={todos:'Todo el archivo','80':'Años 80','90':'Años 90','00':'Años 2000','10':'Años 2010','20':'Años 2020'};
+const photoFile=link=>decodeURIComponent(link.href.split('/').pop());
 // Un solo oyente en la página: alcanza también a las tarjetas que se crean después de cargar.
 function countClick(event){
   if(event.type==='auxclick'&&event.button!==1)return;
-  const link=event.target.closest?.('a[href],.filter');
+  const link=event.target.closest?.('a[href],.filter,.roster summary');
   if(!link)return;
+  if(link.matches('summary')){
+    if(link.parentElement.open)return; // Se está cerrando.
+    const card=link.closest('.photo-card');
+    const [prefix,label]=link.textContent.startsWith('Nómina')?['nomina-','Nómina: ']:['torneos-','Torneos por confirmar: '];
+    return countEvent(prefix+photoFile(card.querySelector('.photo-open')),label+card.querySelector('h3').textContent);
+  }
   const era=link.dataset.decade||link.dataset.era;
   if(era)return countEvent('decada-'+era,'Década: '+eraNames[era]);
   const href=link.getAttribute('href');
   if(href.startsWith('#')){const id=href.slice(1);return countEvent('menu-'+id,'Menú: '+(sectionNames[id]||id))}
   const cardTitle=link.closest('.card,.photo-card')?.querySelector('h3')?.textContent;
   if(link.matches('.card'))return countEvent('video-'+new URL(link.href).searchParams.get('v'),'Video: '+cardTitle);
-  if(link.matches('.photo-open'))return countEvent('foto-'+decodeURIComponent(link.href.split('/').pop()),'Foto: '+cardTitle);
+  if(link.matches('.photo-open'))return countEvent('foto-'+photoFile(link),'Foto: '+cardTitle);
   const host=link.hostname.replace(/^www\./,'');
   countEvent('enlace-'+host,'Enlace externo: '+host);
 }

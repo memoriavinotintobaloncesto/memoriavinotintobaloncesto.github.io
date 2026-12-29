@@ -3851,6 +3851,7 @@ contactForm.addEventListener('submit',async event=>{
     contactForm.reset();checkContactFiles();
     formStatus.textContent='Mensaje enviado. Gracias por ayudar a completar la memoria.';
     formStatus.hidden=false;formStatus.focus();
+    countEvent('formulario-enviado','Formulario: mensaje enviado');
   }catch(error){
     console.error('Contacto:',error);
     sendError.textContent='No pudimos confirmar el envío. Tu mensaje sigue aquí: revisa la conexión e inténtalo de nuevo.';
@@ -3860,6 +3861,28 @@ contactForm.addEventListener('submit',async event=>{
   }
 });
 checkContactFiles();
+// Medidor de visitas GoatCounter, sin cookies. Nunca recibe lo escrito en el formulario ni en los buscadores.
+window.goatcounter={endpoint:'https://memoriavinotintobaloncesto.goatcounter.com/count',path:'/',no_events:true};
+function countEvent(path,title){try{window.goatcounter.count?.({path,title,event:true})}catch(error){console.warn('Medidor:',error)}}
+const sectionNames={inicio:'Inicio',archivo:'Videos',fotos:'Fotos selecciones','fotos-individuales':'Fotos individuales',decadas:'Décadas',proyecto:'El proyecto',contacto:'Contacto','fuentes-debut':'Fuentes del debut'};
+const eraNames={todos:'Todo el archivo','80':'Años 80','90':'Años 90','00':'Años 2000','10':'Años 2010','20':'Años 2020'};
+// Un solo oyente en la página: alcanza también a las tarjetas que se crean después de cargar.
+function countClick(event){
+  if(event.type==='auxclick'&&event.button!==1)return;
+  const link=event.target.closest?.('a[href],.filter');
+  if(!link)return;
+  const era=link.dataset.decade||link.dataset.era;
+  if(era)return countEvent('decada-'+era,'Década: '+eraNames[era]);
+  const href=link.getAttribute('href');
+  if(href.startsWith('#')){const id=href.slice(1);return countEvent('menu-'+id,'Menú: '+(sectionNames[id]||id))}
+  const cardTitle=link.closest('.card,.photo-card')?.querySelector('h3')?.textContent;
+  if(link.matches('.card'))return countEvent('video-'+new URL(link.href).searchParams.get('v'),'Video: '+cardTitle);
+  if(link.matches('.photo-open'))return countEvent('foto-'+decodeURIComponent(link.href.split('/').pop()),'Foto: '+cardTitle);
+  const host=link.hostname.replace(/^www\./,'');
+  countEvent('enlace-'+host,'Enlace externo: '+host);
+}
+document.addEventListener('click',countClick);document.addEventListener('auxclick',countClick);
+const counterScript=document.createElement('script');counterScript.src='/goatcounter.js';counterScript.async=true;document.head.appendChild(counterScript);
 </script></body></html>
 
 

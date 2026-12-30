@@ -2605,12 +2605,17 @@
     "tournaments": [
       "Sudamericano 1983"
     ],
-    "photoLabel": "Foto por buscar",
+    "photo": "player-george-dzubak-concord-1975.jpg",
+    "photoSource": "https://www.facebook.com/photo/?fbid=420114509632833&set=a.395243479481311",
+    "photoLabel": "Con Concord High School (Delaware), febrero de 1975; no es con la selección · Foto: Fred Comegys, prensa de Delaware · Vía Remember When: Delaware",
     "debut": "21 de mayo de 1983 · Sudamericano 1983 · debutante #129",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1958 · Anzoátegui · 1,90 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "career": "Concord High School, promoción 1976 · University of the Pacific (NCAA) · Terminó su carrera con la selección de Venezuela",
+    "careerSource": "https://www.instagram.com/chsathletichof/p/DdkjWoJxGc1/",
+    "careerSourceLabel": "Salón de la Fama de Concord High"
   },
   {
     "name": "Germán Garrido",

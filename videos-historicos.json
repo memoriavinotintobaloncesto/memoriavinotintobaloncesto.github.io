@@ -24,30 +24,21 @@
     "era": "80",
     "opponent": "Argentina.",
     "event": "Selección · 1988",
-    "title": "Parte 1/3.Preolimpico de Basketball.Montevideo 1988. Venezuela vs Argentina.",
+    "title": "Preolimpico de Basketball.Montevideo 1988. Venezuela vs Argentina.",
     "id": "rVKFZYQyvQw",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Preolímpicos y repechajes"
-  },
-  {
-    "year": 1988,
-    "era": "80",
-    "opponent": "Argentina.",
-    "event": "Selección · 1988",
-    "title": "Parte 2/3.Preolímpico de Basketball.Montevideo 1988. Venezuela vs Argentina.",
-    "id": "hD7V3ghJP2g",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Preolímpicos y repechajes"
-  },
-  {
-    "year": 1988,
-    "era": "80",
-    "opponent": "Argentina.",
-    "event": "Selección · 1988",
-    "title": "Parte 3/3.Preolímpico de Basketball. Montevideo 1988. Venezuela vs Argentina.",
-    "id": "x_Wn3bTrfUE",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Preolímpicos y repechajes"
+    "tournament": "Preolímpicos y repechajes",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "hD7V3ghJP2g",
+        "label": "Parte 2"
+      },
+      {
+        "id": "x_Wn3bTrfUE",
+        "label": "Parte 3"
+      }
+    ]
   },
   {
     "year": 1989,
@@ -434,40 +425,25 @@
     "era": "00",
     "opponent": "",
     "event": "Archivo histórico",
-    "title": "VEN VS USA 1ER. CUARTO.f4v",
+    "title": "Venezuela vs. Estados Unidos",
     "id": "SWASCSuuhiE",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Otros / por identificar"
-  },
-  {
-    "year": null,
-    "era": "00",
-    "opponent": "Estados Unidos",
-    "event": "Archivo histórico",
-    "title": "Venezuela vs. Estados Unidos · 2.º cuarto",
-    "id": "qx_3XS3kqhQ",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Otros / por identificar"
-  },
-  {
-    "year": null,
-    "era": "00",
-    "opponent": "Estados Unidos",
-    "event": "Archivo histórico",
-    "title": "Venezuela vs. Estados Unidos · 3.º cuarto",
-    "id": "1Efs6nNJqbE",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Otros / por identificar"
-  },
-  {
-    "year": null,
-    "era": "00",
-    "opponent": "Estados Unidos",
-    "event": "Archivo histórico",
-    "title": "Venezuela vs. Estados Unidos · 4.º cuarto",
-    "id": "19cPnn5x1lU",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Otros / por identificar"
+    "tournament": "Otros / por identificar",
+    "partLabel": "1.er cuarto",
+    "parts": [
+      {
+        "id": "qx_3XS3kqhQ",
+        "label": "2.º cuarto"
+      },
+      {
+        "id": "1Efs6nNJqbE",
+        "label": "3.er cuarto"
+      },
+      {
+        "id": "19cPnn5x1lU",
+        "label": "4.º cuarto"
+      }
+    ]
   },
   {
     "year": null,
@@ -504,60 +480,51 @@
     "era": "00",
     "opponent": "Serbia",
     "event": "Selección · 2006",
-    "title": "Group A | Venezuela vs Serbia | FIBA World Cup 2006 | First half | Lithuanian",
+    "title": "Group A | Venezuela vs Serbia | FIBA World Cup 2006 | Lithuanian",
     "id": "K4y14Jxu0J0",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Mundiales FIBA"
-  },
-  {
-    "year": 2006,
-    "era": "00",
-    "opponent": "Serbia",
-    "event": "Selección · 2006",
-    "title": "Group A | Venezuela vs Serbia | FIBA World Cup 2006 | Second half | Lithuanian",
-    "id": "ihvXxCAf8j0",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Mundiales FIBA"
+    "tournament": "Mundiales FIBA",
+    "partLabel": "1.er tiempo",
+    "parts": [
+      {
+        "id": "ihvXxCAf8j0",
+        "label": "2.º tiempo"
+      }
+    ]
   },
   {
     "year": 2007,
     "era": "00",
     "opponent": "Nueva Zelanda",
     "event": "Selección · 2007",
-    "title": "Nueva Zelanda vs Venezuela · Serie amistosa 2007 · Juego 1 (20 de julio), parte 1",
+    "title": "Nueva Zelanda vs Venezuela · Serie amistosa 2007 · Juego 1 (20 de julio)",
     "id": "sxdiCVc4jEc",
     "note": "Video sugerido y aprobado por Anyel; juego completo en dos partes.",
-    "tournament": "Amistosos y preparación"
+    "tournament": "Amistosos y preparación",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "xdLfMZS7PHM",
+        "label": "Parte 2"
+      }
+    ]
   },
   {
     "year": 2007,
     "era": "00",
     "opponent": "Nueva Zelanda",
     "event": "Selección · 2007",
-    "title": "Nueva Zelanda vs Venezuela · Serie amistosa 2007 · Juego 1 (20 de julio), parte 2",
-    "id": "xdLfMZS7PHM",
-    "note": "Video sugerido y aprobado por Anyel; juego completo en dos partes.",
-    "tournament": "Amistosos y preparación"
-  },
-  {
-    "year": 2007,
-    "era": "00",
-    "opponent": "Nueva Zelanda",
-    "event": "Selección · 2007",
-    "title": "Nueva Zelanda vs Venezuela · Serie amistosa 2007 · Juego 2 (22 de julio), parte 1",
+    "title": "Nueva Zelanda vs Venezuela · Serie amistosa 2007 · Juego 2 (22 de julio)",
     "id": "_h0YwOi6iB8",
     "note": "Video sugerido y aprobado por Anyel.",
-    "tournament": "Amistosos y preparación"
-  },
-  {
-    "year": 2007,
-    "era": "00",
-    "opponent": "Nueva Zelanda",
-    "event": "Selección · 2007",
-    "title": "Nueva Zelanda vs Venezuela · Serie amistosa 2007 · Juego 2 (22 de julio), parte 2",
-    "id": "v51lGjNxjmw",
-    "note": "Video sugerido y aprobado por Anyel.",
-    "tournament": "Amistosos y preparación"
+    "tournament": "Amistosos y preparación",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "v51lGjNxjmw",
+        "label": "Parte 2"
+      }
+    ]
   },
   {
     "year": 2007,
@@ -655,210 +622,317 @@
     "era": "00",
     "opponent": "",
     "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Brasil Parte 01",
+    "title": "Sudamericano 2008 Venezuela-Brasil",
     "id": "Z1eBp6U0qwc",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
+    "tournament": "Sudamericanos",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "i_BlcV6486A",
+        "label": "Parte 2"
+      },
+      {
+        "id": "dgamPegM8W0",
+        "label": "Parte 3"
+      },
+      {
+        "id": "aM5pxttNL_0",
+        "label": "Parte 4"
+      },
+      {
+        "id": "KKUHCxCPfDc",
+        "label": "Parte 5"
+      },
+      {
+        "id": "e1mduLusgDI",
+        "label": "Parte 6"
+      },
+      {
+        "id": "cP3AwfyNv3o",
+        "label": "Parte 7"
+      },
+      {
+        "id": "qMJHHJuS02s",
+        "label": "Parte 8"
+      }
+    ]
   },
   {
     "year": 2008,
     "era": "00",
     "opponent": "",
     "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Brasil Parte 02",
-    "id": "i_BlcV6486A",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Brasil Parte 03",
-    "id": "dgamPegM8W0",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Brasil Parte 04",
-    "id": "aM5pxttNL_0",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Brasil Parte 05",
-    "id": "KKUHCxCPfDc",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Brasil Parte 06",
-    "id": "e1mduLusgDI",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Brasil Parte 07",
-    "id": "cP3AwfyNv3o",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Brasil Parte 08",
-    "id": "qMJHHJuS02s",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Colombia Parte 01",
+    "title": "Sudamericano 2008 Venezuela-Colombia",
     "id": "8LMGNssqSx8",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
+    "tournament": "Sudamericanos",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "1-r5PSzXp_8",
+        "label": "Parte 2"
+      },
+      {
+        "id": "VFSOJ8oDhgE",
+        "label": "Parte 3"
+      },
+      {
+        "id": "3XC-px4AY58",
+        "label": "Parte 4"
+      },
+      {
+        "id": "P73tqO0OgEA",
+        "label": "Parte 5"
+      },
+      {
+        "id": "aGLYrugFuYg",
+        "label": "Parte 6"
+      },
+      {
+        "id": "yzlSHG6Qjts",
+        "label": "Parte 7"
+      },
+      {
+        "id": "FG8c8ACoSl4",
+        "label": "Parte 8"
+      },
+      {
+        "id": "o-W-sCEyk5o",
+        "label": "Parte 9"
+      }
+    ]
   },
   {
     "year": 2008,
     "era": "00",
     "opponent": "",
     "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Colombia Parte 02",
-    "id": "1-r5PSzXp_8",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Colombia Parte 03",
-    "id": "VFSOJ8oDhgE",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Colombia Parte 04",
-    "id": "3XC-px4AY58",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Colombia Parte 05",
-    "id": "P73tqO0OgEA",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Colombia Parte 06",
-    "id": "aGLYrugFuYg",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Colombia Parte 07",
-    "id": "yzlSHG6Qjts",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Colombia Parte 08",
-    "id": "FG8c8ACoSl4",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
-  },
-  {
-    "year": 2008,
-    "era": "00",
-    "opponent": "",
-    "event": "Selección · 2008",
-    "title": "Sudamericano 2008 Venezuela-Chile Parte 1",
+    "title": "Sudamericano 2008 Venezuela-Chile",
     "id": "o3gHtNwzc8A",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Sudamericanos"
+    "tournament": "Sudamericanos",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "m1QFWIhLZDk",
+        "label": "Parte 2"
+      },
+      {
+        "id": "2hNDbVztrLs",
+        "label": "Parte 3"
+      },
+      {
+        "id": "9tUXpYpcnDw",
+        "label": "Parte 4"
+      },
+      {
+        "id": "JewsrSbWs88",
+        "label": "Parte 5"
+      },
+      {
+        "id": "NIvgHTBHuMk",
+        "label": "Parte 6"
+      },
+      {
+        "id": "zAMxzoqDlV0",
+        "label": "Parte 7"
+      },
+      {
+        "id": "6R-PIB6kRKU",
+        "label": "Parte 8"
+      },
+      {
+        "id": "Ot0wcREjS6A",
+        "label": "Parte 9"
+      },
+      {
+        "id": "-x_O-ipW4FE",
+        "label": "Parte 10"
+      },
+      {
+        "id": "6J4ZSjWr1Dw",
+        "label": "Parte 11"
+      },
+      {
+        "id": "C4sLT-ggFJ0",
+        "label": "Parte 12"
+      },
+      {
+        "id": "0exhCrtsa4M",
+        "label": "Parte 13"
+      },
+      {
+        "id": "rRiVhZe49y0",
+        "label": "Parte 14"
+      },
+      {
+        "id": "Bp7TQ_124lQ",
+        "label": "Parte 15"
+      },
+      {
+        "id": "b7VWZgYUY1Y",
+        "label": "Parte 16",
+        "only": "estudio"
+      }
+    ]
   },
   {
     "year": 2009,
     "era": "00",
     "opponent": "",
     "event": "Selección · 2009",
-    "title": "Venezuela - Puerto Rico Baloncesto Amistoso 07/08/2009 1 de 12",
+    "title": "Venezuela - Puerto Rico Baloncesto Amistoso 07/08/2009",
     "id": "o7--pgQjc-U",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Amistosos y preparación"
+    "tournament": "Amistosos y preparación",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "RP7hGohnDBE",
+        "label": "Parte 2"
+      },
+      {
+        "id": "TMSh2lald6o",
+        "label": "Parte 3"
+      },
+      {
+        "id": "px1d0S9DM6o",
+        "label": "Parte 4"
+      },
+      {
+        "id": "L1GjXsQGs7A",
+        "label": "Parte 5"
+      },
+      {
+        "id": "Osczjb5IeZY",
+        "label": "Parte 6"
+      },
+      {
+        "id": "NY8BShBmQes",
+        "label": "Parte 7"
+      },
+      {
+        "id": "EqTtGFnGWhE",
+        "label": "Parte 8"
+      },
+      {
+        "id": "AUMBniWEOh0",
+        "label": "Parte 9"
+      },
+      {
+        "id": "Bua0a1Loe8g",
+        "label": "Parte 10"
+      },
+      {
+        "id": "MC4m9S3nFO4",
+        "label": "Parte 11"
+      },
+      {
+        "id": "2TU5foHzHDY",
+        "label": "Parte 12"
+      }
+    ]
   },
   {
     "year": 2009,
     "era": "00",
     "opponent": "",
     "event": "Selección · 2009",
-    "title": "Venezuela - Puerto Rico Baloncesto Amistoso 08/08/2009 1 de 18",
+    "title": "Venezuela - Puerto Rico Baloncesto Amistoso 08/08/2009",
     "id": "exZZf5xSKQc",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Amistosos y preparación"
+    "tournament": "Amistosos y preparación",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "egCHAJRBvWE",
+        "label": "Parte 2"
+      },
+      {
+        "id": "hWg8fLY-uNU",
+        "label": "Parte 3"
+      },
+      {
+        "id": "7DTcXCc3OoY",
+        "label": "Parte 4"
+      },
+      {
+        "id": "A7JMy7fPG4w",
+        "label": "Parte 5"
+      },
+      {
+        "id": "cp9Q5tvxTi4",
+        "label": "Parte 6"
+      },
+      {
+        "id": "NvTadb7teJA",
+        "label": "Parte 7"
+      },
+      {
+        "id": "9X0DiJYr3j8",
+        "label": "Parte 8"
+      },
+      {
+        "id": "AeFdHajoI9w",
+        "label": "Parte 9"
+      },
+      {
+        "id": "_r3yfS-Sua0",
+        "label": "Parte 10",
+        "only": "entrevistas"
+      },
+      {
+        "id": "J2k3htfk20c",
+        "label": "Parte 11"
+      },
+      {
+        "id": "Kf8q2V8qQ7k",
+        "label": "Parte 12"
+      },
+      {
+        "id": "MGW0O1OAsaw",
+        "label": "Parte 13"
+      },
+      {
+        "id": "Dz6FodioiaA",
+        "label": "Parte 14"
+      },
+      {
+        "id": "jNELc5yodmM",
+        "label": "Parte 15"
+      },
+      {
+        "id": "3BzJr4Ort8o",
+        "label": "Parte 16"
+      },
+      {
+        "id": "6aRfjMgH8p0",
+        "label": "Parte 17"
+      },
+      {
+        "id": "pNrdUlasyo4",
+        "label": "Parte 18",
+        "only": "entrevistas"
+      }
+    ]
   },
   {
     "year": 2009,
     "era": "00",
     "opponent": "Group stage  |  Argentina",
     "event": "Selección · 2009",
-    "title": "Group stage  |  Argentina vs Venezuela |  2009 FIBA Americas Championship  |  First half",
+    "title": "Group stage  |  Argentina vs Venezuela |  2009 FIBA Americas Championship",
     "id": "YeZGKm26dOQ",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "FIBA Américas / AmeriCup"
-  },
-  {
-    "year": 2009,
-    "era": "00",
-    "opponent": "Group stage  |  Argentina",
-    "event": "Selección · 2009",
-    "title": "Group stage  |  Argentina vs Venezuela |  2009 FIBA Americas Championship  |  Second half",
-    "id": "Ck229u7q6NI",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "FIBA Américas / AmeriCup"
+    "tournament": "FIBA Américas / AmeriCup",
+    "partLabel": "1.er tiempo",
+    "parts": [
+      {
+        "id": "Ck229u7q6NI",
+        "label": "2.º tiempo"
+      }
+    ]
   },
   {
     "year": null,
@@ -915,40 +989,25 @@
     "era": "10",
     "opponent": "",
     "event": "Selección · 2011",
-    "title": "Argentina-Venezuela, básquetbol Torneo de las Américas (Preolímpico) 2011 Parte #1",
+    "title": "Argentina-Venezuela, básquetbol Torneo de las Américas (Preolímpico) 2011",
     "id": "V0QC57HZta8",
     "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Preolímpicos y repechajes"
-  },
-  {
-    "year": 2011,
-    "era": "10",
-    "opponent": "",
-    "event": "Selección · 2011",
-    "title": "Argentina-Venezuela, básquetbol Torneo de las Américas (Preolímpico) 2011 Parte #2",
-    "id": "wK_OjBeHOcU",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Preolímpicos y repechajes"
-  },
-  {
-    "year": 2011,
-    "era": "10",
-    "opponent": "",
-    "event": "Selección · 2011",
-    "title": "Argentina-Venezuela, básquetbol Torneo de las Américas (Preolímpico) 2011 Parte #3",
-    "id": "sHVWiG8VjJc",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Preolímpicos y repechajes"
-  },
-  {
-    "year": 2011,
-    "era": "10",
-    "opponent": "",
-    "event": "Selección · 2011",
-    "title": "Argentina-Venezuela, básquetbol Torneo de las Américas (Preolímpico) 2011 Parte #4",
-    "id": "0lGgLjYRmhQ",
-    "note": "Enlace tomado de la exportación de Notion.",
-    "tournament": "Preolímpicos y repechajes"
+    "tournament": "Preolímpicos y repechajes",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "wK_OjBeHOcU",
+        "label": "Parte 2"
+      },
+      {
+        "id": "sHVWiG8VjJc",
+        "label": "Parte 3"
+      },
+      {
+        "id": "0lGgLjYRmhQ",
+        "label": "Parte 4"
+      }
+    ]
   },
   {
     "year": 2011,
@@ -1226,40 +1285,25 @@
     "era": "10",
     "opponent": "China",
     "event": "Selección · 2015",
-    "title": "China vs Venezuela (equipo alternativo) · Copa Stankovic 2015, tercer puesto (7 de agosto) · Venezuela ganó 71-68 · Parte 1 de 4",
+    "title": "China vs Venezuela (equipo alternativo) · Copa Stankovic 2015, tercer puesto (7 de agosto) · Venezuela ganó 71-68",
     "id": "Bo7rZym7cr0",
     "note": "Video sugerido y aprobado por Anyel, que indicó aclarar que es un equipo alternativo, previo a la AmeriCup 2015. Fecha: lavinotinto.com y 163.com.",
-    "tournament": "Amistosos y preparación"
-  },
-  {
-    "year": 2015,
-    "era": "10",
-    "opponent": "China",
-    "event": "Selección · 2015",
-    "title": "China vs Venezuela (equipo alternativo) · Copa Stankovic 2015, tercer puesto (7 de agosto) · Venezuela ganó 71-68 · Parte 2 de 4",
-    "id": "WnecsySoP1Q",
-    "note": "Video sugerido y aprobado por Anyel, que indicó aclarar que es un equipo alternativo, previo a la AmeriCup 2015. Fecha: lavinotinto.com y 163.com.",
-    "tournament": "Amistosos y preparación"
-  },
-  {
-    "year": 2015,
-    "era": "10",
-    "opponent": "China",
-    "event": "Selección · 2015",
-    "title": "China vs Venezuela (equipo alternativo) · Copa Stankovic 2015, tercer puesto (7 de agosto) · Venezuela ganó 71-68 · Parte 3 de 4",
-    "id": "bGTLLXagrVI",
-    "note": "Video sugerido y aprobado por Anyel, que indicó aclarar que es un equipo alternativo, previo a la AmeriCup 2015. Fecha: lavinotinto.com y 163.com.",
-    "tournament": "Amistosos y preparación"
-  },
-  {
-    "year": 2015,
-    "era": "10",
-    "opponent": "China",
-    "event": "Selección · 2015",
-    "title": "China vs Venezuela (equipo alternativo) · Copa Stankovic 2015, tercer puesto (7 de agosto) · Venezuela ganó 71-68 · Parte 4 de 4",
-    "id": "RXqTbIOos_4",
-    "note": "Video sugerido y aprobado por Anyel, que indicó aclarar que es un equipo alternativo, previo a la AmeriCup 2015. Fecha: lavinotinto.com y 163.com.",
-    "tournament": "Amistosos y preparación"
+    "tournament": "Amistosos y preparación",
+    "partLabel": "Parte 1",
+    "parts": [
+      {
+        "id": "WnecsySoP1Q",
+        "label": "Parte 2"
+      },
+      {
+        "id": "bGTLLXagrVI",
+        "label": "Parte 3"
+      },
+      {
+        "id": "RXqTbIOos_4",
+        "label": "Parte 4"
+      }
+    ]
   },
   {
     "year": 2015,

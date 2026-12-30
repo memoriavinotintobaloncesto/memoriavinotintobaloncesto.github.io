@@ -116,6 +116,7 @@
   },
   {
     "tournaments": [],
+    "position": "Escolta",
     "photo": "assets/player-arian-amundaray-instagram.jpg",
     "name": "Arian Amundaray",
     "photoLabel": "Foto: Instagram de Arian Amundaray (@amundaray_a3) · Fotógrafo por confirmar",
@@ -1101,6 +1102,7 @@
       "Juegos Olímpicos 2016",
       "Repechaje olímpico 2012"
     ],
+    "position": "Escolta",
     "photo": "assets/player-john-cox-fiba-2016.jpg",
     "photoSource": "https://www.proballers.com/basketball/player/12801/john-cox",
     "photoLabel": "Foto: FIBA (temporada 2016-2017), vía Proballers",

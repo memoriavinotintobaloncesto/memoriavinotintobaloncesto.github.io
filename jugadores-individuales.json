@@ -2079,12 +2079,14 @@
     "tournaments": [
       "Bolivarianos 1977"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Foto de 2024: fotograma de la entrevista a Alexis Urdaneta “Chocolate” hecha por Walcelio Rodríguez para Arte Final Radio (Instagram, 03/05/2024) · Aportada por Anyel",
     "debut": "1977 · Bolivarianos 1977 · debutante #114",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1955 · Bolívar · 1,85 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-alexis-urdaneta-2024.png",
+    "photoSource": "https://www.instagram.com/reel/C6hjALxO0t8/"
   },
   {
     "name": "Alí Machado",

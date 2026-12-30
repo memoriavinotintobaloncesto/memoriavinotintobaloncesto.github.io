@@ -2198,10 +2198,16 @@
     "tournaments": [
       "Sudamericano 1977"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Recorte de un montaje de “Griegos en Venezuela - El Proyecto” (Facebook, 22/05/2021), que lo nombra Arístides Komninakis · No es con la selección · Autor no indicado",
     "debut": "20 de febrero de 1977 · Sudamericano 1977 · debutante #112",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-aristides-comminakis.png",
+    "photoSource": "https://www.facebook.com/photo/?fbid=241507664435475&set=pcb.241508021102106",
+    "position": "Ala-pívot",
+    "career": "Nació en 1953 · Caracas · 1,97 m · Esperos Kallithea y AEK (Grecia) · Ahorristas de Caracas · Legisladores de Carabobo",
+    "careerSource": "https://www.facebook.com/photo/?fbid=241507664435475&set=pcb.241508021102106",
+    "careerSourceLabel": "Griegos en Venezuela"
   },
   {
     "name": "Armando Naranjo",

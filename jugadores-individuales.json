@@ -3573,7 +3573,8 @@
     "debut": "17 de septiembre de 1973 · Centrobasket 1973 · debutante #103",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=191"
+    "photoSource": "https://www.banescopedia.banesco.com/bitstream/handle/100/24937/BD41_416_000033.pdf?isAllowed=y&sequence=1#page=191",
+    "photoSmall": true
   },
   {
     "name": "Raúl Machado",

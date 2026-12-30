@@ -2451,10 +2451,15 @@
     "tournaments": [
       "Centrobasket 1975"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Recorte de la foto del Centrobasket 1975, aportada por Anyel · Autor no indicado · Jugador identificado por Anyel · Foto comentada en el grupo de Facebook “Recordando a la Liga Especial de Basketball - Venezuela”, propiedad de Mauricio Tovar (reportero gráfico)",
     "debut": "16 de mayo de 1975 · Centrobasket 1975 · debutante #105",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-edgar-barrios-1975.png",
+    "photoSource": "https://www.facebook.com/groups/lev.basketball/permalink/10163881561578602/",
+    "photoPosition": "center top",
+    "photoZoom": "1.4",
+    "photoZoomOrigin": "50% 0%"
   },
   {
     "name": "Edgar Bello",
@@ -2993,15 +2998,10 @@
     "tournaments": [
       "Centrobasket 1975"
     ],
-    "photoLabel": "Recorte de la foto del Centrobasket 1975, aportada por Anyel · Autor no indicado · Jugador identificado por Anyel · Foto comentada en el grupo de Facebook “Recordando a la Liga Especial de Basketball - Venezuela”, propiedad de Mauricio Tovar (reportero gráfico)",
+    "photoLabel": "Foto por buscar",
     "debut": "16 de mayo de 1975 · Centrobasket 1975 · debutante #109",
     "debutType": "oficial",
-    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photo": "assets/player-jose-lopez-1975.png",
-    "photoSource": "https://www.facebook.com/groups/lev.basketball/permalink/10163881561578602/",
-    "photoPosition": "center top",
-    "photoZoom": "1.4",
-    "photoZoomOrigin": "50% 0%"
+    "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
   },
   {
     "name": "José Luis Fernández",

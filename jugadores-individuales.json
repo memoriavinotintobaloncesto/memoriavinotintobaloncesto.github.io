@@ -3109,7 +3109,8 @@
     "tournaments": [
       "FIBA Américas 2007"
     ],
-    "photoLabel": "Foto aportada por Anyel · Fuente y autor por confirmar",
+    "photoLabel": "Fotograma de video · China vs. Venezuela, Copa Stankovic 2015 · Canal TraceBuddy (YouTube)",
+    "photoSource": "https://www.youtube.com/watch?v=WnecsySoP1Q&t=824s",
     "debut": "22 de agosto de 2007 · debutante #190",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/history/184-fiba-americup/3302/players/142935-kevin-palacios",
@@ -3117,10 +3118,7 @@
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1984 · Caracas · 2,03 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photo": "assets/player-kevin-palacios-anyel.png",
-    "photoPosition": "center top",
-    "photoZoom": "1.5",
-    "photoZoomOrigin": "86% 0%"
+    "photo": "assets/player-kevin-palacios-stankovic-2015.png"
   },
   {
     "name": "Lancelott Bobb",

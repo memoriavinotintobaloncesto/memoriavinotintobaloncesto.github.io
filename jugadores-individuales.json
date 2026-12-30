@@ -2787,7 +2787,7 @@
     "tournaments": [
       "FIBA Américas 2007"
     ],
-    "photoLabel": "Se Habla Basket, “Trotamundos pone en el Mercado a Hernan Salcedo” (20/01/2015) · Autor de la foto no indicado",
+    "photoLabel": "Con el uniforme de Venezuela (n.º 8) · Foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "22 de agosto de 2007 · debutante #188",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/en/history/184-fiba-americup/3302/players/132337-hernan-salcedo",
@@ -2795,11 +2795,10 @@
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1980 · Anzoátegui · 1,98 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoSource": "https://www.sehablabasket.com/2015/01/trotamundos-pone-en-el-mercado-hernan.html",
-    "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQNbzMV4duxwVgZVMMe6KvxoP9kPuqDhezvEVcRm1zM58OXKcq0F3nec48kb0CnDsyb1uWLQ40NaJm-2z0j0XauoyAgwYpZ9mXpS7ZraQPZ4NraclB0NvJ9NfteJnjWPbGgNEkO9CtE9E/s1600/hernan+salcedo.jpg",
-    "photoPosition": "19% top",
-    "photoZoom": "1.6",
-    "photoZoomOrigin": "47% 0%"
+    "photo": "assets/player-hernan-salcedo-2007.png",
+    "photoPosition": "center top",
+    "photoZoom": "1.25",
+    "photoZoomOrigin": "100% 6%"
   },
   {
     "name": "Hiram Massó",

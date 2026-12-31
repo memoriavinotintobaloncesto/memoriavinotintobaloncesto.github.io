@@ -135,7 +135,7 @@
     "year": 1982,
     "file": "Seleccion_1982-Springfield.jpg",
     "title": "Preselección de Venezuela · amistoso en Springfield",
-    "tournament": "Por identificar",
+    "tournament": "Amistoso 1982",
     "roster": [
       "Nelson “Kako” Solórzano",
       "Gustavo Maza",
@@ -215,7 +215,7 @@
     "year": 1987,
     "file": "Seleccion_1983-previa-1987.png",
     "title": "Selección de Venezuela · foto previa al Sudamericano 1987",
-    "tournament": "Por identificar",
+    "tournament": "Sudamericano 1987 · previa",
     "roster": [
       "Douglas Barinas",
       "Felice Parisi",
@@ -238,8 +238,8 @@
     "file": "Seleccion_1984-1886.png",
     "title": "Preselección de Venezuela · Campeonato Sudamericano 1987",
     "roster": [],
-    "tournament": "Por identificar",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina.",
+    "tournament": "Sudamericano 1987 · preselección",
+    "rosterNote": "Nómina pendiente: no se encontró una fuente que nombre a esta preselección.",
     "sourceLabel": "Torneo identificado por Anyel"
   },
   {
@@ -934,7 +934,7 @@
     "tournament": "Por identificar",
     "sourceLabel": "Foto aportada por Anyel",
     "roster": [],
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina."
+    "rosterNote": "Nómina por confirmar. Según los números usados en el Mundial 2019, probablemente estén Gregory Vargas (5), Jhornan Zamora (7), Luis Bethelmy (11), Miguel Ruiz (14) y Dwight Lewis (21)."
   },
   {
     "era": "10",
@@ -1012,19 +1012,55 @@
     "era": "20",
     "year": 2022,
     "file": "20-Venezuela_1S-2022.jfif",
-    "title": "Venezuela · primera mitad de 2022",
-    "roster": [],
-    "tournament": "Por identificar",
-    "rosterNote": "La etiqueta indica primera o segunda mitad de 2022; falta identificar el torneo de esta foto."
+    "title": "Venezuela · Clasificatorio al Mundial 2023 · primera mitad de 2022",
+    "roster": [
+      "Gregory Vargas",
+      "Garly Sojo",
+      "Jhornan Zamora",
+      "David Cubillán",
+      "Pedro Chourio",
+      "José Ascanio",
+      "Miguel Ruiz",
+      "Windi Graterol",
+      "Heissler Guillent",
+      "Yohanner Sifontes",
+      "Michael Carrera",
+      "Néstor Colmenares"
+    ],
+    "tournament": "Clasificatorios Mundial 2023",
+    "rosterNote": "Nómina probable, en orden de número de camiseta: los números de la foto se cruzaron con las estadísticas de FIBA del torneo. Falta confirmar el partido.",
+    "source": "https://reports.fiba.basketball/reports/2023/FIBA%20Basketball%20World%20Cup%202023%20Americas%20Qualifiers/Window%205/2022-11-10/E7_CAN_VEN/accumulated-statistics_VEN_20221110.pdf",
+    "sourceLabel": "FIBA · estadísticas acumuladas"
   },
   {
     "era": "20",
     "year": 2022,
     "file": "21-Venezuela_2S-2022.jfif",
-    "title": "Venezuela · segunda mitad de 2022",
-    "roster": [],
-    "tournament": "Por identificar",
-    "rosterNote": "La etiqueta indica primera o segunda mitad de 2022; falta identificar el torneo de esta foto."
+    "title": "Venezuela · Clasificatorio al Mundial 2023 · agosto de 2022",
+    "roster": [
+      "Gregory Vargas",
+      "Garly Sojo",
+      "Jhornan Zamora",
+      "David Cubillán",
+      "José Ascanio",
+      "Miguel Ruiz",
+      "Windi Graterol",
+      "Heissler Guillent",
+      "Yohanner Sifontes",
+      "Michael Carrera",
+      "José Materán",
+      "Néstor Colmenares"
+    ],
+    "tournament": "Clasificatorios Mundial 2023",
+    "rosterNote": "Nómina en orden de número de camiseta. Los números de la foto coinciden con la planilla de FIBA de ese partido.",
+    "coaches": [
+      "Fernando Duró",
+      "Pablo Favarel · asistente",
+      "Ronald Guillén · asistente"
+    ],
+    "result": "Venezuela 76-72 República Dominicana, 29 de agosto de 2022, Barquisimeto",
+    "source": "https://reports.fiba.basketball/reports/2023/FIBA%20Basketball%20World%20Cup%202023%20Americas%20Qualifiers/Window%204/2022-08-29/E4_VEN_DOM/start-list_E4_VEN_DOM_20220829.pdf",
+    "sourceLabel": "FIBA · planilla del partido"
   },
   {
     "era": "20",
@@ -1053,23 +1089,53 @@
     "era": "20",
     "year": 2024,
     "file": "Captura_de_pantalla_2025-08-19_115045.png",
-    "title": "Selección de Venezuela · primer semestre de 2024",
-    "roster": [],
-    "tournament": "Por identificar",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina."
+    "title": "Selección de Venezuela · Clasificatorios AmeriCup 2025 · noviembre de 2024",
+    "roster": [
+      "Fabrizio Pugliatti",
+      "Yeferson Guerra",
+      "Carlos Lemus",
+      "Jhornan Zamora",
+      "José Ascanio",
+      "Anyelo Cisneros",
+      "Yohanner Sifontes",
+      "Franger Pirela",
+      "Michael Carrera",
+      "Edwin Mijares",
+      "Néstor Colmenares",
+      "Enrique Medina"
+    ],
+    "tournament": "Clasificatorios AmeriCup 2025",
+    "rosterNote": "Nómina en orden de número de camiseta. Es la misma lista de FIBA para los partidos ante Argentina (22 de noviembre) y Chile (25 de noviembre); los números visibles coinciden.",
+    "source": "https://www.fiba.basketball/en/news/rosters-confirmed-for-americup-qualifiers-november-22-games",
+    "sourceLabel": "FIBA · nóminas del 22 de noviembre de 2024"
   },
   {
     "era": "20",
-    "year": 2024,
+    "year": 2025,
     "file": "Clasificatorios_AmeriCup_2025_2024.jpg",
-    "title": "Selección de Venezuela · Clasificatorios AmeriCup 2025",
-    "roster": [],
+    "title": "Selección de Venezuela · Clasificatorios AmeriCup 2025 · febrero de 2025",
+    "roster": [
+      "Fabrizio Pugliatti",
+      "Gregory Vargas",
+      "Jhornan Zamora",
+      "David Cubillán",
+      "José Ascanio",
+      "Miguel Ruiz",
+      "Windi Graterol",
+      "Anyelo Cisneros",
+      "Yohanner Sifontes",
+      "Fernando Fuenmayor",
+      "José Materán",
+      "Enrique Medina"
+    ],
     "tournament": "Por identificar",
-    "rosterNote": "La imagen no identifica un torneo con suficiente precisión para atribuir una nómina.",
+    "rosterNote": "Nómina en orden de número de camiseta. Los números de la foto coinciden con la lista de FIBA para ese partido.",
     "coaches": [
       "Ronald Guillén"
     ],
-    "sourceLabel": "Foto, nómina y datos aportados por Anyel"
+    "sourceLabel": "FIBA · nóminas del 20 de febrero de 2025",
+    "result": "Venezuela 67-64 Argentina, 20 de febrero de 2025, Parque Miranda (Caracas)",
+    "source": "https://www.fiba.basketball/en/events/fiba-americup-2025-qualifiers/news/rosters-confirmed-for-fiba-americup-qualifiers-february-20-games"
   },
   {
     "era": "20",

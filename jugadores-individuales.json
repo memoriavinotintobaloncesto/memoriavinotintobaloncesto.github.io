@@ -1650,16 +1650,23 @@
   },
   {
     "name": "Nicolás Palma",
-    "tournaments": [],
-    "photo": "assets/player-nicolas-palma.png",
-    "photoLabel": "Foto aportada por Anyel · fondo modificado",
+    "tournaments": [
+      "Pre-Clasificatorios AmeriCup 2029"
+    ],
+    "photo": "assets/player-nicolas-palma-fiba.jpg",
+    "photoLabel": "Foto: FIBA",
     "debut": "26 de noviembre de 2026 · debutante #252",
     "debutType": "oficial",
     "debutSource": "https://www.fiba.basketball/es/events/fiba-americup-2029-pre-qualifiers/teams/venezuela/420424-jheffendrick-nicolas-palma-alvarez",
     "debutLabel": "Debut oficial confirmado · jugó al menos un segundo",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "bio": "Nació en 2004 · Miranda · 1,96 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bio": "Nació el 6 de septiembre de 2004 · Miranda · 1,96 m",
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "stat": "Pre-Clasificatorios AmeriCup 2029: 7 puntos y 2 rebotes en 3 partidos, con el n.º 23.",
+    "statSource": "https://www.fiba.basketball/es/events/fiba-americup-2029-pre-qualifiers/teams/venezuela/420424-jheffendrick-nicolas-palma-alvarez",
+    "statLabel": "Estadísticas y fecha de nacimiento: FIBA",
+    "photoPosition": "center top",
+    "photoSource": "https://www.fiba.basketball/es/events/fiba-americup-2029-pre-qualifiers/teams/venezuela/420424-jheffendrick-nicolas-palma-alvarez"
   },
   {
     "name": "Omar Walcott",

@@ -104,15 +104,18 @@
     "tournaments": [
       "AmeriCup 2025"
     ],
-    "photo": "assets/player-anyelo-cisneros.png",
-    "photoLabel": "Foto aportada por Anyel · fondo modificado",
+    "photo": "assets/player-anyelo-cisneros-venezuela.jpg",
+    "photoLabel": "Con el uniforme de Venezuela · Foto de Facebook aportada por Anyel · Fuente y autor por confirmar",
     "debut": "29 de junio de 2021 · debutante #234",
     "debutType": "oficial",
     "debutLabel": "Debut oficial confirmado · Preolímpico de Kaunas",
     "debutSource": "https://focoinformativo.site/venezuela-pierde-76-65-ante-lituania-en-el-arranque-del-repechaje-olimpico-del-baloncesto/",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1997 · Miranda · 2,00 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center top",
+    "photoZoom": "1.2",
+    "photoZoomOrigin": "50% 0%"
   },
   {
     "tournaments": [],
@@ -619,16 +622,18 @@
     "tournaments": [
       "AmeriCup 2025"
     ],
-    "photo": "assets/player-enrique-medina-anyel.png",
+    "photo": "assets/player-enrique-medina-venezuela.jpg",
     "debut": "13 de noviembre de 2022 · debutante #242",
     "debutType": "oficial",
     "debutLabel": "Debut oficial confirmado · República Dominicana vs. Venezuela",
     "debutSource": "https://lamananadigital.com/pivot-falconiano-debuto-con-la-seleccion-venezolana-de-baloncesto/",
-    "photoLabel": "Copia local · foto aportada por Anyel",
+    "photoLabel": "Con el uniforme de Venezuela (n.º 7) · Foto de Facebook aportada por Anyel · Fuente y autor por confirmar",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 2004 · Falcón · 2,21 m",
     "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
-    "photoPosition": "center 56%"
+    "photoPosition": "center top",
+    "photoZoom": "1.15",
+    "photoZoomOrigin": "46% 0%"
   },
   {
     "photo": "assets/player-ernesto-hernandez-anyel.jpg",
@@ -701,15 +706,18 @@
       "AmeriCup 2022",
       "AmeriCup 2025"
     ],
-    "photo": "assets/player-fernando-fuenmayor.png",
-    "photoLabel": "Foto aportada por Anyel · fondo modificado",
+    "photo": "assets/player-fernando-fuenmayor-venezuela.jpg",
+    "photoLabel": "Con el uniforme de Venezuela (n.º 27) · Foto de Facebook aportada por Anyel · Fuente y autor por confirmar",
     "debut": "2 de septiembre de 2022 · debutante #238",
     "debutType": "oficial",
     "debutLabel": "Debut oficial confirmado · Venezuela vs. Panamá",
     "debutSource": "https://www.sehablabasket.com/2022/09/primer-paso-venezuela-vencio-panama-en.html",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 2000 · Zulia · 2,01 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center top",
+    "photoZoom": "1.45",
+    "photoZoomOrigin": "68% 0%"
   },
   {
     "name": "Francisco Centeno",
@@ -1978,16 +1986,18 @@
     "tournaments": [
       "AmeriCup 2025"
     ],
-    "photo": "assets/player-yeferson-guerra-local.jpg",
-    "photoSource": "https://pbs.twimg.com/media/Gj7gdhRaYAAIjy8.jpg",
-    "photoLabel": "Copia local · foto aportada por Anyel",
+    "photo": "assets/player-yeferson-guerra-venezuela.jpg",
+    "photoLabel": "Con el uniforme de Venezuela (n.º 3) · Foto de Facebook aportada por Anyel · Fuente y autor por confirmar",
     "debut": "22 de febrero de 2024 · debutante #244",
     "debutType": "oficial",
     "debutSource": "https://www.liderendeportes.com/basketball/seleccion-nacional/yeferson-guerra-seoane-siempre-me-dio-la-confianza/",
     "debutLabel": "Debut oficial confirmado · Venezuela vs. Colombia",
     "debutNumberSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 2003 · Miranda · 1,88 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center top",
+    "photoZoom": "1.5",
+    "photoZoomOrigin": "38% 0%"
   },
   {
     "name": "Yohanner Sifontes",

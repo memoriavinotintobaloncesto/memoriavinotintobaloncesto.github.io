@@ -1101,14 +1101,14 @@
     "positionSource": "https://basketball.latinbasket.com/player/Harold-Keeling/14382",
     "positionSourceLabel": "Latinbasket",
     "positionCredit": "segunda posición, según Anyel Guevara G.",
-    "photo": "assets/player-harold-keeling-anyel.jpg",
-    "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU3QS7B5Vy7iGTE0l-XCMk0MPqfi5OMbE7bz18J7QGzg&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "photo": "assets/player-harold-keeling-venezuela.jpg",
+    "photoLabel": "Con la camiseta de Venezuela (n.º 12) · Foto: cachebongo41 (Facebook) · Aportada por Anyel · Autor no indicado",
     "debut": "14 de junio de 1999 · Sudamericano 1999 · debutante #172",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1963 · Estados Unidos · 1,93 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "left top"
   },
   {
     "name": "Heberth Bayona",

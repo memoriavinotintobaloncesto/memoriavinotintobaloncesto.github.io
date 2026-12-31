@@ -2171,12 +2171,13 @@
     "tournaments": [
       "Sudamericano 1979"
     ],
-    "photoLabel": "Foto por buscar",
+    "photoLabel": "Con el uniforme de Guaiqueríes de Margarita; no es con la selección · Recorte de una foto grupal de Facebook aportada por Anyel, que lo identificó · Fuente y autor por confirmar",
     "debut": "14 de abril de 1979 · Sudamericano 1979 · debutante #119",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1958 · Caracas · 1,80 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photo": "assets/player-antonio-morales-guaiqueries.png"
   },
   {
     "name": "Arcadio Silva",

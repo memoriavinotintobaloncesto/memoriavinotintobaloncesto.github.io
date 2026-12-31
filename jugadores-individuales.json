@@ -2317,14 +2317,14 @@
     "position": "Alero",
     "position2": "Escolta",
     "positionCredit": "según Anyel Guevara G.",
-    "photo": "assets/player-victor-gonzalez-anyel.jpg",
-    "photoSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxkWNqLlpux3S57KuhjvbzGCIUbgEJQUe8HVYcmZRUq3VucJQJ3HOucPwq&s=10",
-    "photoLabel": "Copia local · imagen aportada por Anyel",
+    "photo": "assets/player-victor-gonzalez-venezuela.jpg",
+    "photoLabel": "Con el uniforme de Venezuela (n.º 17) · Recorte de una foto aportada por Anyel · Fuente y autor por confirmar",
     "debut": "28 de mayo de 1993 · Sudamericano 1993 · debutante #153",
     "debutType": "oficial",
     "debutSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
     "bio": "Nació en 1969 · Caracas · 1,98 m",
-    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores"
+    "bioSource": "https://la-vinotinto-del-basket.netlify.app/jugadores",
+    "photoPosition": "center 18%"
   },
   {
     "name": "Vladimir Heredia",

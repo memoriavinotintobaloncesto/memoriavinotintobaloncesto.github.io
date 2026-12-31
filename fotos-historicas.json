@@ -1030,9 +1030,28 @@
     "year": 2022,
     "file": "20-Venezuela_1S-2022.jfif",
     "title": "Venezuela · Clasificatorio al Mundial 2023 · primera mitad de 2022",
-    "roster": [],
+    "roster": [
+      "Garly Sojo",
+      "Michael Carrera",
+      "Miguel Ruiz",
+      "Windi Graterol",
+      "Néstor Colmenares",
+      "José Ascanio",
+      "Yohanner Sifontes",
+      "Gregory Vargas",
+      "Heissler Guillent",
+      "David Cubillán",
+      "Pedro Chourio",
+      "Jhornan Zamora"
+    ],
     "tournament": "Clasificatorios Mundial 2023",
-    "rosterNote": "Nómina por confirmar."
+    "rosterNote": "De izquierda a derecha, según Anyel Guevara G. De pie: Favarel, Sojo, Carrera, Ruiz, Duró, Graterol, Colmenares, Ascanio y Guillén. Agachados: Sifontes, Vargas, Guillent, Cubillán, Chourio y Zamora.",
+    "coaches": [
+      "Fernando Duró",
+      "Pablo Favarel (primer asistente técnico)",
+      "Ronald Guillén (segundo asistente técnico)"
+    ],
+    "sourceLabel": "Nómina aportada por Anyel"
   },
   {
     "era": "20",
